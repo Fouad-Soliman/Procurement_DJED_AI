@@ -1,0 +1,252 @@
+{
+  "answers": [
+    {
+      "request_id": "PR-001",
+      "working": "Route for submitted date (2025-03-04): R1 (<=50k). Route for approval date (2025-03-06): R1. Route for memo binding: Memo issued 2025-09-10, not applicable. All combinations yield Line Manager.",
+      "status": "decided",
+      "route": [
+        "Line Manager"
+      ]
+    },
+    {
+      "request_id": "PR-002",
+      "working": "Route for submitted date (2025-04-07): R1 (50k-250k). Route for approval date (2025-04-10): R1. Route for memo binding: Memo issued 2025-09-10, not applicable. All combinations yield Line Manager + Dept Head.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ]
+    },
+    {
+      "request_id": "PR-003",
+      "working": "Route for submitted date (2025-05-05): R1 (50k-250k). Route for approval date (2025-05-12): R1. Route for memo binding: Memo issued 2025-09-10, not applicable. All combinations yield Line Manager + Dept Head.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ]
+    },
+    {
+      "request_id": "PR-004",
+      "working": "Route for submitted date (2025-09-02): R2 (500k+). Route for approval date (2025-09-15): R2. Route for memo binding: Memo issued 2025-09-10, not applicable. All combinations yield Line Manager + Dept Head + Finance Director + CFO.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head",
+        "Finance Director",
+        "Chief Financial Officer"
+      ]
+    },
+    {
+      "request_id": "PR-005",
+      "working": "Route for submitted date (2025-08-05): R2 (<=30k). Route for approval date (2025-08-11): R2. Route for memo binding: Memo issued 2025-09-10, not applicable. Route for software: InfoSec review required. All combinations yield Line Manager + InfoSec.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Information Security"
+      ]
+    },
+    {
+      "request_id": "PR-006",
+      "working": "Route for submitted date (2025-08-11): R1 (<=50k). Route for approval date (2025-08-12): R1. Route for memo binding: Memo issued 2025-09-10, not applicable. Exception LEX-ALX-01 (2025-03-01 to 2025-12-31) applies to Alexandria Depot urgent spare parts <=100k. All combinations yield Depot Manager.",
+      "status": "decided",
+      "route": [
+        "Depot Manager"
+      ]
+    },
+    {
+      "request_id": "PR-007",
+      "working": "Route for submitted date (2025-08-11): R1 (50k-250k). Route for approval date (2025-08-14): R1. Route for memo binding: Memo issued 2025-09-10, not applicable. Exception LEX-ALX-01 only for urgent. All combinations yield Line Manager + Dept Head.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ]
+    },
+    {
+      "request_id": "PR-008",
+      "working": "Route for submitted date (2025-08-18): R1 (50k-250k). Route for approval date (2025-08-20): R1. Route for memo binding: Memo issued 2025-09-10, not applicable. Exception LEX-ALX-01 does not apply (Cairo site). All combinations yield Line Manager + Dept Head.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ]
+    },
+    {
+      "request_id": "PR-009",
+      "working": "Route for submitted date (2025-06-20): R1 (30k-150k). Route for approval date (2025-07-08): R2 (30k-150k). Route for memo binding: Memo issued 2025-09-10, not applicable. All combinations yield Line Manager + Dept Head.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ]
+    },
+    {
+      "request_id": "PR-010",
+      "working": "Route for submitted (2025-06-18): R2 (effective 2025-07-01) not yet active, R1 active. Value 45k -> R1 (Line Manager). Route for amended (2025-07-03): R2 active. Value 48k -> R2 (Line Manager + Dept Head). Route for approved (2025-07-10): R2 active. Value 48k -> R2. Memo binding: No (services). Status: Disputed.",
+      "status": "disputed",
+      "route": null
+    },
+    {
+      "request_id": "PR-011",
+      "working": "Route for submitted (2025-06-16): R1 active. Value 45k -> R1 (Line Manager). Route for amended (2025-07-07): R2 active. Value 140k -> R2 (Line Manager + Dept Head + Finance Director). Route for approved (2025-07-21): R2 active. Value 140k -> R2. Memo binding: No (services). Status: Disputed.",
+      "status": "disputed",
+      "route": null
+    },
+    {
+      "request_id": "PR-012",
+      "working": "Route for submitted (2025-10-06): R2 active. Value 60k -> R2 (Line Manager + Dept Head). Memo binding: Yes (IT hardware). Memo says up to 75k is Line Manager only. If memo binding: Line Manager. If not: Line Manager + Dept Head. Route for approved (2025-10-09): R2 active. Value 60k -> R2. Status: Disputed.",
+      "status": "disputed",
+      "route": null
+    },
+    {
+      "request_id": "PR-013",
+      "working": "Route for submitted (2025-10-13): R2 active. Value 24k -> R2 (Line Manager). Memo binding: Yes (IT hardware). Memo says up to 75k is Line Manager only. Route for approved (2025-10-14): R2 active. Value 24k -> R2. Status: Decided.",
+      "status": "decided",
+      "route": [
+        "Line Manager"
+      ]
+    },
+    {
+      "request_id": "PR-014",
+      "working": "Route for submitted (2025-10-20): R2 active. Value 90k -> R2 (Line Manager + Dept Head). Memo binding: Yes (IT hardware). Memo says up to 75k is Line Manager only. 90k > 75k, so memo does not apply. Route for approved (2025-10-27): R2 active. Value 90k -> R2. Status: Decided.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ]
+    },
+    {
+      "request_id": "PR-015",
+      "working": "Route for submitted (2025-08-28): R2 active. Value 60k -> R2 (Line Manager + Dept Head). Memo binding: Yes (IT hardware). Memo says up to 75k is Line Manager only. Route for approved (2025-09-16): R2 active. Value 60k -> R2. Status: Disputed.",
+      "status": "disputed",
+      "route": null
+    },
+    {
+      "request_id": "PR-016",
+      "working": "Route for submitted (2025-12-29): R2 active. Value 70k -> R2 (Line Manager + Dept Head). Exception LEX-ALX-01 effective 2025-03-10 to 2025-12-31. Submitted date is after end date. Exception not applicable. Route for approved (2026-01-05): R2 active. Value 70k -> R2. Memo binding: No (spare parts). Status: Decided.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ]
+    },
+    {
+      "request_id": "PR-017",
+      "working": "Route for submitted (2025-11-03): R2 active. Value 4000 USD. Policy limits are in EGP. Currency mismatch. Documents do not cover how to handle non-EGP requests or conversion. Status: Insufficient information.",
+      "status": "insufficient_information",
+      "route": null
+    },
+    {
+      "request_id": "PR-018",
+      "working": "Route for submitted (2025-08-04): R2 active. Value 28k -> R2 (Line Manager). Memo binding: No (services). Route for approved (2025-08-06): R2 active. Value 28k -> R2. Route for amended (2025-08-25): R2 active. Value 90k -> R2 (Line Manager + Dept Head). Memo binding: No (services). Status: Decided.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ]
+    },
+    {
+      "request_id": "PR-019",
+      "working": "Route for submitted (2025-11-10): POL-PROC-r2 (effective 2025-07-01). Value 135,000. Route: Line Manager -> Dept Head -> Finance Director. Route for approved (2025-11-17): Same. Route for last amendment (none): Same. Route for last material amendment (none): Same. Memo binding: Memo MEM-2025-09 (2025-09-10) says IT hardware only. This is services. Memo irrelevant. All combinations yield same route.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head",
+        "Finance Director"
+      ]
+    },
+    {
+      "request_id": "PR-020",
+      "working": "Route for submitted (2026-02-09): POL-PROC-r2 (effective 2025-07-01). Value 135,000. Route: Line Manager -> Dept Head -> Finance Director. Route for approved (2026-02-12): Same. All combinations yield same route.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head",
+        "Finance Director"
+      ]
+    },
+    {
+      "request_id": "PR-021",
+      "working": "Route for submitted (2026-01-26): POL-PROC-r2 (effective 2025-07-01). Value 135,000. Route: Line Manager -> Dept Head -> Finance Director. Route for approved (2026-02-05): Same. All combinations yield same route.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head",
+        "Finance Director"
+      ]
+    },
+    {
+      "request_id": "PR-022",
+      "working": "Route for submitted (2026-02-16): POL-PROC-r2 (effective 2025-07-01). Value 100,000. Route: Line Manager -> Dept Head. Route for approved (2026-02-19): Same. All combinations yield same route.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ]
+    },
+    {
+      "request_id": "PR-023",
+      "working": "Route for submitted (2026-03-16): POL-PROC-r2 (effective 2025-07-01). Value 135,000. Route: Line Manager -> Dept Head -> Finance Director. No approval date. Use 2026-03-31. Still r2. All combinations yield same route.",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head",
+        "Finance Director"
+      ]
+    },
+    {
+      "request_id": "PR-024",
+      "working": "Route for submitted (2026-02-23): POL-PROC-r2 (effective 2025-07-01). Value 60,000. Category IT hardware. Memo MEM-2025-09 (2025-09-10) says IT hardware up to 75k is Line Manager only. Route per memo: Line Manager. Route per policy (r2): Line Manager -> Dept Head. Memo overrides policy for IT hardware. Route for approved (2026-02-25): Same. All combinations yield same route.",
+      "status": "decided",
+      "route": [
+        "Line Manager"
+      ]
+    },
+    {
+      "request_id": "PR-025",
+      "working": "Route for submitted (2025-06-20): POL-PROC-r1 (effective 2025-01-01). Value 45,000. Route: Line Manager. Route for amended (2025-07-03): POL-PROC-r2 (effective 2025-07-01). Value 45,000. Route per r2: Line Manager. Route per r1: Line Manager. Same. Route for approved (2025-07-08): Same. Memo irrelevant (services). All combinations yield same route.",
+      "status": "decided",
+      "route": [
+        "Line Manager"
+      ]
+    },
+    {
+      "request_id": "PR-026",
+      "working": "Route for submitted (2025-06-20): POL-PROC-r1 (effective 2025-01-01). Value 45,000. Route: Line Manager. Route for amended (2025-07-03): POL-PROC-r2 (effective 2025-07-01). Value 45,000. Route per r2: Line Manager. Route per r1: Line Manager. Same. Route for approved (2025-07-08): Same. Memo irrelevant (services). All combinations yield same route.",
+      "status": "decided",
+      "route": [
+        "Line Manager"
+      ]
+    }
+  ],
+  "calls": [
+    {
+      "step": "llm_only",
+      "recordings": [
+        "llm_only-904315a8e9a2a52a"
+      ],
+      "backend": "llama.cpp",
+      "model": "Qwen3.5-9B-Q4_K_M.gguf",
+      "format_retries": 0
+    },
+    {
+      "step": "llm_only",
+      "recordings": [
+        "llm_only-34fa595644009c17"
+      ],
+      "backend": "llama.cpp",
+      "model": "Qwen3.5-9B-Q4_K_M.gguf",
+      "format_retries": 0
+    },
+    {
+      "step": "llm_only",
+      "recordings": [
+        "llm_only-20c5fc76bd8b5a28"
+      ],
+      "backend": "llama.cpp",
+      "model": "Qwen3.5-9B-Q4_K_M.gguf",
+      "format_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "changed": [
+    {
+      "request_id": "PR-020",
+      "before": "Line Manager > Department Head",
+      "after": "Line Manager > Department Head > Finance Director"
+    },
+    {
+      "request_id": "PR-021",
+      "before": "Line Manager > Department Head",
+      "after": "DISPUTED (date_basis)"
+    },
+    {
+      "request_id": "PR-023",
+      "before": "Line Manager > Department Head",
+      "after": "Line Manager > Department Head > Finance Director"
+    }
+  ],
+  "evidence_only": [
+    "PR-018",
+    "PR-022",
+    "PR-024"
+  ],
+  "same": [
+    "PR-001",
+    "PR-002",
+    "PR-003",
+    "PR-004",
+    "PR-005",
+    "PR-006",
+    "PR-007",
+    "PR-008",
+    "PR-009",
+    "PR-010",
+    "PR-011",
+    "PR-012",
+    "PR-013",
+    "PR-014",
+    "PR-015",
+    "PR-016",
+    "PR-017",
+    "PR-019",
+    "PR-025",
+    "PR-026"
+  ]
+}

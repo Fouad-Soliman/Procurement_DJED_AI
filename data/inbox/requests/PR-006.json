@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-006",
+  "title": "Conveyor bearing, line stopped",
+  "site": "Alexandria Depot",
+  "category": "spare_parts",
+  "urgent": true,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-08-11",
+      "amount": 85000
+    },
+    {
+      "type": "approved",
+      "date": "2025-08-12"
+    }
+  ]
+}

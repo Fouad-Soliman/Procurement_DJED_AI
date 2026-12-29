@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-002",
+  "title": "Forklift safety training",
+  "site": "Cairo Head Office",
+  "category": "services",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-04-07",
+      "amount": 50000
+    },
+    {
+      "type": "approved",
+      "date": "2025-04-10"
+    }
+  ]
+}

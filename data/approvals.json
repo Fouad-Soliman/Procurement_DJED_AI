@@ -1,0 +1,33 @@
+{
+  "note": "Synthetic demo approvals, used only by the repeatable batch run. No real person made them.",
+  "policies": {
+    "approved_by": "Demo reviewer (synthetic)",
+    "condition": "Only if the drafted rules equal the handwritten reference in rules.json or edits/r3-rules.json."
+  },
+  "facts_log": [
+    {
+      "action": "proposed",
+      "fact_id": "FACT-001",
+      "by": "Demo buyer (synthetic)",
+      "at": "2025-12-01",
+      "fact": {
+        "type": "exchange_rate",
+        "text": "USD requests are converted at 1 USD = 50 EGP from 1 July 2025 to 31 December 2026.",
+        "reason": "The policy sets limits in EGP and gives no conversion rule.",
+        "doc_id": null,
+        "effective_from": "2025-07-01",
+        "effective_to": "2026-12-31",
+        "payload": {
+          "currency": "USD",
+          "rate": 50
+        }
+      }
+    },
+    {
+      "action": "approved",
+      "fact_id": "FACT-001",
+      "by": "Demo finance reviewer (synthetic)",
+      "at": "2025-12-02"
+    }
+  ]
+}

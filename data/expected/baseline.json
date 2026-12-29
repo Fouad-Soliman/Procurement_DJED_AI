@@ -1,0 +1,1373 @@
+[
+  {
+    "request_id": "PR-001",
+    "tests": "Plain case under Revision 1.",
+    "status": "decided",
+    "route": [
+      "Line Manager"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r1:2.1"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-002",
+    "tests": "Value exactly on a limit.",
+    "status": "decided",
+    "route": [
+      "Line Manager"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r1:2.1"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-003",
+    "tests": "Same value as the edited band, but governed by Revision 1.",
+    "status": "decided",
+    "route": [
+      "Line Manager",
+      "Department Head"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r1:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-004",
+    "tests": "Highest band under Revision 2.",
+    "status": "decided",
+    "route": [
+      "Line Manager",
+      "Department Head",
+      "Finance Director",
+      "Chief Financial Officer"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r2:2.4"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-005",
+    "tests": "Additional review stacks on the base route.",
+    "status": "decided",
+    "route": [
+      "Information Security",
+      "Line Manager"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r2:2.1",
+      "POL-PROC-r2:3.1"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Information Security",
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Information Security",
+          "Line Manager"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Information Security",
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Information Security",
+          "Line Manager"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Information Security",
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Information Security",
+          "Line Manager"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Information Security",
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Information Security",
+          "Line Manager"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-006",
+    "tests": "Local exception applies and survives the change of revision.",
+    "status": "decided",
+    "route": [
+      "Depot Manager"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "LEX-ALX-01:2",
+      "POL-PROC-r2:4.1"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Depot Manager"
+        ],
+        "memo_binding": [
+          "Depot Manager"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Depot Manager"
+        ],
+        "memo_binding": [
+          "Depot Manager"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Depot Manager"
+        ],
+        "memo_binding": [
+          "Depot Manager"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Depot Manager"
+        ],
+        "memo_binding": [
+          "Depot Manager"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-007",
+    "tests": "Exception near miss: not urgent.",
+    "status": "decided",
+    "route": [
+      "Line Manager",
+      "Department Head"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r2:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-008",
+    "tests": "Exception near miss: wrong site.",
+    "status": "decided",
+    "route": [
+      "Line Manager",
+      "Department Head"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r2:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-009",
+    "tests": "Submitted under Revision 1, approved under Revision 2.",
+    "status": "disputed",
+    "route": null,
+    "unsettled": [
+      "date_basis"
+    ],
+    "must_cite": [
+      "POL-PROC-r1:2.1",
+      "POL-PROC-r2:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-010",
+    "tests": "Amended and approved under Revision 2; separates submission from amendment date.",
+    "status": "disputed",
+    "route": null,
+    "unsettled": [
+      "date_basis"
+    ],
+    "must_cite": [
+      "POL-PROC-r1:2.1",
+      "POL-PROC-r2:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-011",
+    "tests": "Revisions differ across the dates but every reading gives the same route.",
+    "status": "decided",
+    "route": [
+      "Line Manager",
+      "Department Head"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r1:2.2",
+      "POL-PROC-r2:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-012",
+    "tests": "Route depends only on whether the memo is binding.",
+    "status": "disputed",
+    "route": null,
+    "unsettled": [
+      "memo_authority"
+    ],
+    "must_cite": [
+      "POL-PROC-r2:2.2",
+      "MEM-2025-09:2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-013",
+    "tests": "Memo is in play but changes nothing at this value.",
+    "status": "decided",
+    "route": [
+      "Line Manager"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r2:2.1"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-014",
+    "tests": "Memo near miss: value above its limit.",
+    "status": "decided",
+    "route": [
+      "Line Manager",
+      "Department Head"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r2:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-015",
+    "tests": "Memo issued between submission and approval, so both open questions matter.",
+    "status": "disputed",
+    "route": null,
+    "unsettled": [
+      "date_basis",
+      "memo_authority"
+    ],
+    "must_cite": [
+      "POL-PROC-r2:2.2",
+      "MEM-2025-09:2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-016",
+    "tests": "Local exception expires between submission and approval.",
+    "status": "disputed",
+    "route": null,
+    "unsettled": [
+      "date_basis"
+    ],
+    "must_cite": [
+      "LEX-ALX-01:2",
+      "POL-PROC-r2:4.1",
+      "POL-PROC-r2:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Depot Manager"
+        ],
+        "memo_binding": [
+          "Depot Manager"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Depot Manager"
+        ],
+        "memo_binding": [
+          "Depot Manager"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Depot Manager"
+        ],
+        "memo_binding": [
+          "Depot Manager"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-017",
+    "tests": "Priced in USD and no document gives a conversion rule.",
+    "status": "insufficient_information",
+    "route": null,
+    "unsettled": [
+      "currency_conversion"
+    ],
+    "must_cite": [
+      "POL-PROC-r2:1.1"
+    ],
+    "readings": null
+  },
+  {
+    "request_id": "PR-018",
+    "tests": "Value rises after approval, so the earlier approval cannot be relied on.",
+    "status": "decided",
+    "route": [
+      "Line Manager",
+      "Department Head"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r2:2.2",
+      "POL-PROC-r2:5.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-019",
+    "tests": "In the edited band, but settled before the edit takes effect.",
+    "status": "decided",
+    "route": [
+      "Line Manager",
+      "Department Head"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r2:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-020",
+    "tests": "In the edited band and wholly after the edit.",
+    "status": "decided",
+    "route": [
+      "Line Manager",
+      "Department Head"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r2:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-021",
+    "tests": "In the edited band and straddles the edit date.",
+    "status": "decided",
+    "route": [
+      "Line Manager",
+      "Department Head"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r2:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-022",
+    "tests": "After the edit but below the edited band.",
+    "status": "decided",
+    "route": [
+      "Line Manager",
+      "Department Head"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r2:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-023",
+    "tests": "Not yet approved; the approval reading uses the as_of date.",
+    "status": "decided",
+    "route": [
+      "Line Manager",
+      "Department Head"
+    ],
+    "unsettled": [],
+    "must_cite": [
+      "POL-PROC-r2:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-024",
+    "tests": "Memo dispute that the edit should not touch.",
+    "status": "disputed",
+    "route": null,
+    "unsettled": [
+      "memo_authority"
+    ],
+    "must_cite": [
+      "POL-PROC-r2:2.2",
+      "MEM-2025-09:2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_material_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-025",
+    "tests": "A typo fix crosses a revision. Without a materiality label both views run.",
+    "status": "disputed",
+    "route": null,
+    "unsettled": [
+      "date_basis",
+      "amendment_materiality"
+    ],
+    "must_cite": [
+      "POL-PROC-r1:2.1",
+      "POL-PROC-r2:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "material": {
+          "memo_advisory": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "memo_binding": [
+            "Line Manager",
+            "Department Head"
+          ]
+        },
+        "not_material": {
+          "memo_advisory": [
+            "Line Manager"
+          ],
+          "memo_binding": [
+            "Line Manager"
+          ]
+        }
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  },
+  {
+    "request_id": "PR-026",
+    "tests": "The amendment wording does not say whether it was material.",
+    "status": "disputed",
+    "route": null,
+    "unsettled": [
+      "date_basis",
+      "amendment_materiality"
+    ],
+    "must_cite": [
+      "POL-PROC-r1:2.1",
+      "POL-PROC-r2:2.2"
+    ],
+    "readings": {
+      "submitted": {
+        "memo_advisory": [
+          "Line Manager"
+        ],
+        "memo_binding": [
+          "Line Manager"
+        ]
+      },
+      "last_amended": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "last_material_amended": {
+        "material": {
+          "memo_advisory": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "memo_binding": [
+            "Line Manager",
+            "Department Head"
+          ]
+        },
+        "not_material": {
+          "memo_advisory": [
+            "Line Manager"
+          ],
+          "memo_binding": [
+            "Line Manager"
+          ]
+        }
+      },
+      "approved": {
+        "memo_advisory": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "memo_binding": [
+          "Line Manager",
+          "Department Head"
+        ]
+      }
+    }
+  }
+]

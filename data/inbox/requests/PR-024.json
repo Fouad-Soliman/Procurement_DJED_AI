@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-024",
+  "title": "Two engineering workstations",
+  "site": "Cairo Head Office",
+  "category": "it_hardware",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2026-02-23",
+      "amount": 60000
+    },
+    {
+      "type": "approved",
+      "date": "2026-02-25"
+    }
+  ]
+}

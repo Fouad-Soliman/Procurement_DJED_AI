@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-009",
+  "title": "Window cleaning contract",
+  "site": "Cairo Head Office",
+  "category": "services",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-06-20",
+      "amount": 45000
+    },
+    {
+      "type": "approved",
+      "date": "2025-07-08"
+    }
+  ]
+}

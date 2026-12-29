@@ -1,0 +1,9 @@
+{
+  "doc_id": "POL-PROC-r3",
+  "kind": "policy",
+  "issued": "2026-01-15",
+  "effective_from": "2026-02-01",
+  "effective_to": null,
+  "replaces": "POL-PROC-r2",
+  "authority": "established"
+}

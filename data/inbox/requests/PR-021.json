@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-021",
+  "title": "Car park resurfacing",
+  "site": "Cairo Head Office",
+  "category": "services",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2026-01-26",
+      "amount": 135000
+    },
+    {
+      "type": "approved",
+      "date": "2026-02-05"
+    }
+  ]
+}

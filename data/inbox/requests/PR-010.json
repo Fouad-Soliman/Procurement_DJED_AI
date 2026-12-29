@@ -1,0 +1,25 @@
+{
+  "request_id": "PR-010",
+  "title": "Pest control contract",
+  "site": "Cairo Head Office",
+  "category": "services",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-06-18",
+      "amount": 45000
+    },
+    {
+      "type": "amended",
+      "date": "2025-07-03",
+      "amount": 48000,
+      "description": "Contract value revised to include the loading area."
+    },
+    {
+      "type": "approved",
+      "date": "2025-07-10"
+    }
+  ]
+}

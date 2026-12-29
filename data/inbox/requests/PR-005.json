@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-005",
+  "title": "Diagram tool licences",
+  "site": "Cairo Head Office",
+  "category": "software",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-08-05",
+      "amount": 22000
+    },
+    {
+      "type": "approved",
+      "date": "2025-08-11"
+    }
+  ]
+}

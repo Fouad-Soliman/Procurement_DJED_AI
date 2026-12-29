@@ -1,0 +1,192 @@
+{
+  "route_or_status_changes": [
+    {
+      "request_id": "PR-020",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head",
+        "Finance Director"
+      ],
+      "unsettled": [],
+      "must_cite": [
+        "POL-PROC-r3:2.3"
+      ],
+      "readings": {
+        "submitted": {
+          "memo_advisory": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "memo_binding": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ]
+        },
+        "last_amended": {
+          "memo_advisory": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "memo_binding": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ]
+        },
+        "last_material_amended": {
+          "memo_advisory": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "memo_binding": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ]
+        },
+        "approved": {
+          "memo_advisory": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "memo_binding": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ]
+        }
+      }
+    },
+    {
+      "request_id": "PR-021",
+      "status": "disputed",
+      "route": null,
+      "unsettled": [
+        "date_basis"
+      ],
+      "must_cite": [
+        "POL-PROC-r2:2.2",
+        "POL-PROC-r3:2.3"
+      ],
+      "readings": {
+        "submitted": {
+          "memo_advisory": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "memo_binding": [
+            "Line Manager",
+            "Department Head"
+          ]
+        },
+        "last_amended": {
+          "memo_advisory": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "memo_binding": [
+            "Line Manager",
+            "Department Head"
+          ]
+        },
+        "last_material_amended": {
+          "memo_advisory": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "memo_binding": [
+            "Line Manager",
+            "Department Head"
+          ]
+        },
+        "approved": {
+          "memo_advisory": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "memo_binding": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ]
+        }
+      }
+    },
+    {
+      "request_id": "PR-023",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head",
+        "Finance Director"
+      ],
+      "unsettled": [],
+      "must_cite": [
+        "POL-PROC-r3:2.3"
+      ],
+      "readings": {
+        "submitted": {
+          "memo_advisory": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "memo_binding": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ]
+        },
+        "last_amended": {
+          "memo_advisory": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "memo_binding": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ]
+        },
+        "last_material_amended": {
+          "memo_advisory": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "memo_binding": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ]
+        },
+        "approved": {
+          "memo_advisory": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ],
+          "memo_binding": [
+            "Line Manager",
+            "Department Head",
+            "Finance Director"
+          ]
+        }
+      }
+    }
+  ],
+  "citation_changes_only": [
+    "PR-018",
+    "PR-022",
+    "PR-024"
+  ],
+  "note": "Every other request must produce identical output before and after the edit."
+}

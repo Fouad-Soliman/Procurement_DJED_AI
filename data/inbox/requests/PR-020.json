@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-020",
+  "title": "Loading bay repairs",
+  "site": "Cairo Head Office",
+  "category": "services",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2026-02-09",
+      "amount": 135000
+    },
+    {
+      "type": "approved",
+      "date": "2026-02-12"
+    }
+  ]
+}

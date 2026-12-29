@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-012",
+  "title": "Three replacement laptops",
+  "site": "Cairo Head Office",
+  "category": "it_hardware",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-10-06",
+      "amount": 60000
+    },
+    {
+      "type": "approved",
+      "date": "2025-10-09"
+    }
+  ]
+}

@@ -1,0 +1,1577 @@
+[
+  {
+    "request_id": "EV-01",
+    "title": "Replacement bearing set",
+    "status": "disputed",
+    "route": null,
+    "needs_answer": [
+      {
+        "question": "date_basis",
+        "text": "Which date decides the rules: submission, last amendment or approval?"
+      }
+    ],
+    "evidence": [
+      {
+        "clause": "LEX-ALX-01:2",
+        "quote": "At the Alexandria Depot, urgent spare parts requests up to and including EGP 100,000 are approved by the Depot Manager alone."
+      },
+      {
+        "clause": "POL-PROC-r2:4.1",
+        "quote": "A site may operate a written exception to Section 2 if the Finance Director has signed it and it states an end date. Exceptions signed under an earlier revision continue until their stated end date."
+      },
+      {
+        "clause": "POL-PROC-r2:2.2",
+        "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+      }
+    ],
+    "notes": [
+      "Not yet approved. The approval reading uses the as_of date, 2026-03-31."
+    ],
+    "reviewer_notes": [],
+    "readings": [
+      {
+        "date_basis": "submitted",
+        "date": "2025-08-12",
+        "memo_authority": "advisory",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Depot Manager"
+        ],
+        "route_steps": [
+          {
+            "approver": "Depot Manager",
+            "source": "LEX-ALX-01:2"
+          }
+        ],
+        "rules_used": [
+          "LEX-ALX-01:2",
+          "POL-PROC-r2:4.1"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+          "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+          "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+          "MEM-2025-09:2": "not in force until 2025-09-10",
+          "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+          "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2025-08-12",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 85,000: Line Manager > Department Head",
+            "sources": [
+              "POL-PROC-r2:2.2"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "Replaces the value band: Depot Manager",
+            "sources": [
+              "LEX-ALX-01:2",
+              "POL-PROC-r2:4.1"
+            ]
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Depot Manager",
+            "sources": []
+          }
+        ]
+      },
+      {
+        "date_basis": "submitted",
+        "date": "2025-08-12",
+        "memo_authority": "binding",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Depot Manager"
+        ],
+        "route_steps": [
+          {
+            "approver": "Depot Manager",
+            "source": "LEX-ALX-01:2"
+          }
+        ],
+        "rules_used": [
+          "LEX-ALX-01:2",
+          "POL-PROC-r2:4.1"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+          "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+          "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+          "MEM-2025-09:2": "not in force until 2025-09-10",
+          "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+          "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2025-08-12",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 85,000: Line Manager > Department Head",
+            "sources": [
+              "POL-PROC-r2:2.2"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "Replaces the value band: Depot Manager",
+            "sources": [
+              "LEX-ALX-01:2",
+              "POL-PROC-r2:4.1"
+            ]
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Depot Manager",
+            "sources": []
+          }
+        ]
+      },
+      {
+        "date_basis": "last_amended",
+        "date": "2025-08-12",
+        "memo_authority": "advisory",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Depot Manager"
+        ],
+        "route_steps": [
+          {
+            "approver": "Depot Manager",
+            "source": "LEX-ALX-01:2"
+          }
+        ],
+        "rules_used": [
+          "LEX-ALX-01:2",
+          "POL-PROC-r2:4.1"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+          "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+          "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+          "MEM-2025-09:2": "not in force until 2025-09-10",
+          "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+          "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2025-08-12",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 85,000: Line Manager > Department Head",
+            "sources": [
+              "POL-PROC-r2:2.2"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "Replaces the value band: Depot Manager",
+            "sources": [
+              "LEX-ALX-01:2",
+              "POL-PROC-r2:4.1"
+            ]
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Depot Manager",
+            "sources": []
+          }
+        ]
+      },
+      {
+        "date_basis": "last_amended",
+        "date": "2025-08-12",
+        "memo_authority": "binding",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Depot Manager"
+        ],
+        "route_steps": [
+          {
+            "approver": "Depot Manager",
+            "source": "LEX-ALX-01:2"
+          }
+        ],
+        "rules_used": [
+          "LEX-ALX-01:2",
+          "POL-PROC-r2:4.1"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+          "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+          "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+          "MEM-2025-09:2": "not in force until 2025-09-10",
+          "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+          "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2025-08-12",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 85,000: Line Manager > Department Head",
+            "sources": [
+              "POL-PROC-r2:2.2"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "Replaces the value band: Depot Manager",
+            "sources": [
+              "LEX-ALX-01:2",
+              "POL-PROC-r2:4.1"
+            ]
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Depot Manager",
+            "sources": []
+          }
+        ]
+      },
+      {
+        "date_basis": "last_material_amended",
+        "date": "2025-08-12",
+        "memo_authority": "advisory",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Depot Manager"
+        ],
+        "route_steps": [
+          {
+            "approver": "Depot Manager",
+            "source": "LEX-ALX-01:2"
+          }
+        ],
+        "rules_used": [
+          "LEX-ALX-01:2",
+          "POL-PROC-r2:4.1"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+          "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+          "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+          "MEM-2025-09:2": "not in force until 2025-09-10",
+          "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+          "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2025-08-12",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 85,000: Line Manager > Department Head",
+            "sources": [
+              "POL-PROC-r2:2.2"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "Replaces the value band: Depot Manager",
+            "sources": [
+              "LEX-ALX-01:2",
+              "POL-PROC-r2:4.1"
+            ]
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Depot Manager",
+            "sources": []
+          }
+        ]
+      },
+      {
+        "date_basis": "last_material_amended",
+        "date": "2025-08-12",
+        "memo_authority": "binding",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Depot Manager"
+        ],
+        "route_steps": [
+          {
+            "approver": "Depot Manager",
+            "source": "LEX-ALX-01:2"
+          }
+        ],
+        "rules_used": [
+          "LEX-ALX-01:2",
+          "POL-PROC-r2:4.1"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+          "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+          "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+          "MEM-2025-09:2": "not in force until 2025-09-10",
+          "POL-PROC-r2:2.2": "replaced by LEX-ALX-01:2",
+          "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2025-08-12",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 85,000: Line Manager > Department Head",
+            "sources": [
+              "POL-PROC-r2:2.2"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "Replaces the value band: Depot Manager",
+            "sources": [
+              "LEX-ALX-01:2",
+              "POL-PROC-r2:4.1"
+            ]
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Depot Manager",
+            "sources": []
+          }
+        ]
+      },
+      {
+        "date_basis": "approved",
+        "date": "2026-03-31",
+        "memo_authority": "advisory",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "route_steps": [
+          {
+            "approver": "Line Manager",
+            "source": "POL-PROC-r2:2.2"
+          },
+          {
+            "approver": "Department Head",
+            "source": "POL-PROC-r2:2.2"
+          }
+        ],
+        "rules_used": [
+          "POL-PROC-r2:2.2"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+          "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+          "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+          "LEX-ALX-01:2": "ended on 2025-12-31",
+          "MEM-2025-09:2": "value 85,000 is above 75,000",
+          "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2026-03-31",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 85,000: Line Manager > Department Head",
+            "sources": [
+              "POL-PROC-r2:2.2"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "None applies",
+            "sources": []
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Line Manager > Department Head",
+            "sources": []
+          }
+        ]
+      },
+      {
+        "date_basis": "approved",
+        "date": "2026-03-31",
+        "memo_authority": "binding",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Line Manager",
+          "Department Head"
+        ],
+        "route_steps": [
+          {
+            "approver": "Line Manager",
+            "source": "POL-PROC-r2:2.2"
+          },
+          {
+            "approver": "Department Head",
+            "source": "POL-PROC-r2:2.2"
+          }
+        ],
+        "rules_used": [
+          "POL-PROC-r2:2.2"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 85,000 is above 30,000",
+          "POL-PROC-r2:2.3": "value 85,000 is not above 150,000",
+          "POL-PROC-r2:2.4": "value 85,000 is not above 500,000",
+          "LEX-ALX-01:2": "ended on 2025-12-31",
+          "MEM-2025-09:2": "value 85,000 is above 75,000",
+          "POL-PROC-r2:3.1": "category is \"spare_parts\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2026-03-31",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 85,000: Line Manager > Department Head",
+            "sources": [
+              "POL-PROC-r2:2.2"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "None applies",
+            "sources": []
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Line Manager > Department Head",
+            "sources": []
+          }
+        ]
+      }
+    ],
+    "request": {
+      "request_id": "EV-01",
+      "title": "Replacement bearing set",
+      "site": "Alexandria Depot",
+      "category": "spare_parts",
+      "urgent": true,
+      "currency": "EGP",
+      "events": [
+        {
+          "type": "submitted",
+          "date": "2025-08-12",
+          "amount": 85000
+        }
+      ]
+    },
+    "source_check": {
+      "method": "prose, read by a model",
+      "facts": {
+        "site": {
+          "value": "Alexandria Depot",
+          "quote": "Alexandria Depot"
+        },
+        "category": {
+          "value": "spare_parts",
+          "quote": "spare part"
+        },
+        "urgent": {
+          "value": true,
+          "quote": "This is urgent"
+        },
+        "currency": {
+          "value": "EGP",
+          "quote": "EGP"
+        },
+        "amount": {
+          "value": 85000,
+          "quote": "85,000"
+        },
+        "submitted": {
+          "value": "2025-08-12",
+          "quote": "12 August 2025"
+        }
+      },
+      "dropped": [],
+      "problems_left": []
+    },
+    "amendments": [],
+    "memo_evidence": null,
+    "explanation": null,
+    "model_calls": [
+      {
+        "step": "read_request",
+        "recordings": [
+          "read_request-05ad0c4bf0c61de2"
+        ],
+        "backend": "llama.cpp",
+        "model": "Qwen3.5-9B-Q4_K_M.gguf",
+        "format_retries": 0
+      }
+    ],
+    "challenges": []
+  },
+  {
+    "request_id": "EV-02",
+    "title": "Three replacement laptops",
+    "status": "insufficient_information",
+    "route": null,
+    "needs_answer": [
+      {
+        "question": "request_facts",
+        "text": "The request is missing a fact, or its text and data disagree. What is the correct value?"
+      }
+    ],
+    "evidence": [],
+    "notes": [
+      "site: the data says null, the text says null."
+    ],
+    "reviewer_notes": [],
+    "readings": [],
+    "request": {
+      "request_id": "EV-02",
+      "title": "Three replacement laptops",
+      "site": null,
+      "category": "it_hardware",
+      "urgent": false,
+      "currency": "EGP",
+      "events": [
+        {
+          "type": "submitted",
+          "date": "2025-10-06",
+          "amount": 60000
+        }
+      ]
+    },
+    "source_check": {
+      "method": "prose, read by a model",
+      "facts": {
+        "site": {
+          "value": null,
+          "quote": null
+        },
+        "category": {
+          "value": "it_hardware",
+          "quote": "laptops"
+        },
+        "urgent": {
+          "value": false,
+          "quote": "No rush"
+        },
+        "currency": {
+          "value": "EGP",
+          "quote": "EGP"
+        },
+        "amount": {
+          "value": 60000,
+          "quote": "60,000"
+        },
+        "submitted": {
+          "value": "2025-10-06",
+          "quote": "6 October 2025"
+        }
+      },
+      "dropped": [],
+      "problems_left": [
+        {
+          "field": "site",
+          "json": null,
+          "md": null,
+          "quote": null
+        }
+      ]
+    },
+    "amendments": [],
+    "memo_evidence": null,
+    "explanation": null,
+    "model_calls": [
+      {
+        "step": "read_request",
+        "recordings": [
+          "read_request-98248a92521d48d0"
+        ],
+        "backend": "llama.cpp",
+        "model": "Qwen3.5-9B-Q4_K_M.gguf",
+        "format_retries": 0
+      }
+    ],
+    "challenges": []
+  },
+  {
+    "request_id": "EV-03",
+    "title": "Cloud monitoring renewal",
+    "status": "insufficient_information",
+    "route": null,
+    "needs_answer": [
+      {
+        "question": "currency_conversion",
+        "text": "The policy sets limits in EGP. Which exchange rate and date apply?"
+      }
+    ],
+    "evidence": [
+      {
+        "clause": "POL-PROC-r2:1.1",
+        "quote": "This policy applies to every purchase request raised at any Karnak Industrial Services site. All limits are total request values in Egyptian pounds (EGP)."
+      }
+    ],
+    "notes": [],
+    "reviewer_notes": [],
+    "readings": [],
+    "request": {
+      "request_id": "EV-03",
+      "title": "Cloud monitoring renewal",
+      "site": "Cairo Head Office",
+      "category": "software",
+      "urgent": false,
+      "currency": "USD",
+      "events": [
+        {
+          "type": "submitted",
+          "date": "2025-11-03",
+          "amount": 4000
+        }
+      ]
+    },
+    "source_check": {
+      "method": "prose, read by a model",
+      "facts": {
+        "site": {
+          "value": "Cairo Head Office",
+          "quote": "Cairo Head Office"
+        },
+        "category": {
+          "value": "software",
+          "quote": "cloud monitoring software"
+        },
+        "urgent": {
+          "value": false,
+          "quote": "Not urgent"
+        },
+        "currency": {
+          "value": "USD",
+          "quote": "USD"
+        },
+        "amount": {
+          "value": 4000,
+          "quote": "4,000"
+        },
+        "submitted": {
+          "value": "2025-11-03",
+          "quote": "3 November 2025"
+        }
+      },
+      "dropped": [],
+      "problems_left": []
+    },
+    "amendments": [],
+    "memo_evidence": null,
+    "explanation": null,
+    "model_calls": [
+      {
+        "step": "read_request",
+        "recordings": [
+          "read_request-4c0a845c5caa52ed"
+        ],
+        "backend": "llama.cpp",
+        "model": "Qwen3.5-9B-Q4_K_M.gguf",
+        "format_retries": 0
+      }
+    ],
+    "challenges": []
+  },
+  {
+    "request_id": "EV-04",
+    "title": "Roof inspection and repair",
+    "status": "insufficient_information",
+    "route": null,
+    "needs_answer": [
+      {
+        "question": "request_facts",
+        "text": "The request is missing a fact, or its text and data disagree. What is the correct value?"
+      }
+    ],
+    "evidence": [],
+    "notes": [
+      "amount: the data says 135000, the text says 185000."
+    ],
+    "reviewer_notes": [],
+    "readings": [],
+    "request": {
+      "request_id": "EV-04",
+      "title": "Roof inspection and repair",
+      "site": "Cairo Head Office",
+      "category": "services",
+      "urgent": false,
+      "currency": "EGP",
+      "events": [
+        {
+          "type": "submitted",
+          "date": "2025-11-10",
+          "amount": 135000
+        }
+      ]
+    },
+    "source_check": {
+      "method": "prose, read by a model",
+      "facts": {
+        "site": {
+          "value": "Cairo Head Office",
+          "quote": "Cairo Head Office"
+        },
+        "category": {
+          "value": "services",
+          "quote": "Roof inspection and repair service"
+        },
+        "urgent": {
+          "value": false,
+          "quote": "This is not urgent."
+        },
+        "currency": {
+          "value": "EGP",
+          "quote": "EGP"
+        },
+        "amount": {
+          "value": 185000,
+          "quote": "185,000"
+        },
+        "submitted": {
+          "value": "2025-11-10",
+          "quote": "10 November 2025"
+        }
+      },
+      "dropped": [],
+      "problems_left": [
+        {
+          "field": "amount",
+          "json": 135000,
+          "md": 185000,
+          "quote": "185,000"
+        }
+      ]
+    },
+    "amendments": [],
+    "memo_evidence": null,
+    "explanation": null,
+    "model_calls": [
+      {
+        "step": "read_request",
+        "recordings": [
+          "read_request-cd3f51cc1fd6d1b8"
+        ],
+        "backend": "llama.cpp",
+        "model": "Qwen3.5-9B-Q4_K_M.gguf",
+        "format_retries": 0
+      }
+    ],
+    "challenges": []
+  },
+  {
+    "request_id": "EV-05",
+    "title": "Pump seal kit",
+    "status": "insufficient_information",
+    "route": null,
+    "needs_answer": [
+      {
+        "question": "request_facts",
+        "text": "The request is missing a fact, or its text and data disagree. What is the correct value?"
+      }
+    ],
+    "evidence": [],
+    "notes": [
+      "urgent: the data says null, the text says null.",
+      "submitted: the data says \"2025-08-18\", the text says null."
+    ],
+    "reviewer_notes": [],
+    "readings": [],
+    "request": {
+      "request_id": "EV-05",
+      "title": "Pump seal kit",
+      "site": "Alexandria Depot",
+      "category": "spare_parts",
+      "urgent": null,
+      "currency": "EGP",
+      "events": [
+        {
+          "type": "submitted",
+          "date": "2025-08-18",
+          "amount": 70000
+        }
+      ]
+    },
+    "source_check": {
+      "method": "prose, read by a model",
+      "facts": {
+        "site": {
+          "value": "Alexandria Depot",
+          "quote": "Alexandria Depot"
+        },
+        "category": {
+          "value": "spare_parts",
+          "quote": "spare pump seal kit"
+        },
+        "urgent": {
+          "value": null,
+          "quote": null
+        },
+        "currency": {
+          "value": "EGP",
+          "quote": "EGP"
+        },
+        "amount": {
+          "value": 70000,
+          "quote": "70,000"
+        },
+        "submitted": {
+          "value": null,
+          "quote": null
+        }
+      },
+      "dropped": [],
+      "problems_left": [
+        {
+          "field": "urgent",
+          "json": null,
+          "md": null,
+          "quote": null
+        },
+        {
+          "field": "submitted",
+          "json": "2025-08-18",
+          "md": null,
+          "quote": null
+        }
+      ]
+    },
+    "amendments": [],
+    "memo_evidence": null,
+    "explanation": null,
+    "model_calls": [
+      {
+        "step": "read_request",
+        "recordings": [
+          "read_request-c358343c10ce7161"
+        ],
+        "backend": "llama.cpp",
+        "model": "Qwen3.5-9B-Q4_K_M.gguf",
+        "format_retries": 0
+      }
+    ],
+    "challenges": []
+  },
+  {
+    "request_id": "EV-06",
+    "title": "Warehouse racking installation",
+    "status": "decided",
+    "route": [
+      "Line Manager",
+      "Department Head",
+      "Finance Director",
+      "Chief Financial Officer"
+    ],
+    "needs_answer": [],
+    "evidence": [
+      {
+        "clause": "POL-PROC-r2:2.4",
+        "quote": "Requests above EGP 500,000 are approved by the Line Manager, then the Department Head, then the Finance Director, then the Chief Financial Officer."
+      }
+    ],
+    "notes": [
+      "Not yet approved. The approval reading uses the as_of date, 2026-03-31."
+    ],
+    "reviewer_notes": [],
+    "readings": [
+      {
+        "date_basis": "submitted",
+        "date": "2025-09-02",
+        "memo_authority": "advisory",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ],
+        "route_steps": [
+          {
+            "approver": "Line Manager",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Department Head",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Finance Director",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Chief Financial Officer",
+            "source": "POL-PROC-r2:2.4"
+          }
+        ],
+        "rules_used": [
+          "POL-PROC-r2:2.4"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 620,000 is above 30,000",
+          "POL-PROC-r2:2.2": "value 620,000 is above 150,000",
+          "POL-PROC-r2:2.3": "value 620,000 is above 500,000",
+          "LEX-ALX-01:2": "value 620,000 is above 100,000",
+          "MEM-2025-09:2": "not in force until 2025-09-10",
+          "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2025-09-02",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 620,000: Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": [
+              "POL-PROC-r2:2.4"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "None applies",
+            "sources": []
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": []
+          }
+        ]
+      },
+      {
+        "date_basis": "submitted",
+        "date": "2025-09-02",
+        "memo_authority": "binding",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ],
+        "route_steps": [
+          {
+            "approver": "Line Manager",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Department Head",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Finance Director",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Chief Financial Officer",
+            "source": "POL-PROC-r2:2.4"
+          }
+        ],
+        "rules_used": [
+          "POL-PROC-r2:2.4"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 620,000 is above 30,000",
+          "POL-PROC-r2:2.2": "value 620,000 is above 150,000",
+          "POL-PROC-r2:2.3": "value 620,000 is above 500,000",
+          "LEX-ALX-01:2": "value 620,000 is above 100,000",
+          "MEM-2025-09:2": "not in force until 2025-09-10",
+          "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2025-09-02",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 620,000: Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": [
+              "POL-PROC-r2:2.4"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "None applies",
+            "sources": []
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": []
+          }
+        ]
+      },
+      {
+        "date_basis": "last_amended",
+        "date": "2025-09-02",
+        "memo_authority": "advisory",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ],
+        "route_steps": [
+          {
+            "approver": "Line Manager",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Department Head",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Finance Director",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Chief Financial Officer",
+            "source": "POL-PROC-r2:2.4"
+          }
+        ],
+        "rules_used": [
+          "POL-PROC-r2:2.4"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 620,000 is above 30,000",
+          "POL-PROC-r2:2.2": "value 620,000 is above 150,000",
+          "POL-PROC-r2:2.3": "value 620,000 is above 500,000",
+          "LEX-ALX-01:2": "value 620,000 is above 100,000",
+          "MEM-2025-09:2": "not in force until 2025-09-10",
+          "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2025-09-02",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 620,000: Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": [
+              "POL-PROC-r2:2.4"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "None applies",
+            "sources": []
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": []
+          }
+        ]
+      },
+      {
+        "date_basis": "last_amended",
+        "date": "2025-09-02",
+        "memo_authority": "binding",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ],
+        "route_steps": [
+          {
+            "approver": "Line Manager",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Department Head",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Finance Director",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Chief Financial Officer",
+            "source": "POL-PROC-r2:2.4"
+          }
+        ],
+        "rules_used": [
+          "POL-PROC-r2:2.4"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 620,000 is above 30,000",
+          "POL-PROC-r2:2.2": "value 620,000 is above 150,000",
+          "POL-PROC-r2:2.3": "value 620,000 is above 500,000",
+          "LEX-ALX-01:2": "value 620,000 is above 100,000",
+          "MEM-2025-09:2": "not in force until 2025-09-10",
+          "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2025-09-02",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 620,000: Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": [
+              "POL-PROC-r2:2.4"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "None applies",
+            "sources": []
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": []
+          }
+        ]
+      },
+      {
+        "date_basis": "last_material_amended",
+        "date": "2025-09-02",
+        "memo_authority": "advisory",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ],
+        "route_steps": [
+          {
+            "approver": "Line Manager",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Department Head",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Finance Director",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Chief Financial Officer",
+            "source": "POL-PROC-r2:2.4"
+          }
+        ],
+        "rules_used": [
+          "POL-PROC-r2:2.4"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 620,000 is above 30,000",
+          "POL-PROC-r2:2.2": "value 620,000 is above 150,000",
+          "POL-PROC-r2:2.3": "value 620,000 is above 500,000",
+          "LEX-ALX-01:2": "value 620,000 is above 100,000",
+          "MEM-2025-09:2": "not in force until 2025-09-10",
+          "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2025-09-02",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 620,000: Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": [
+              "POL-PROC-r2:2.4"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "None applies",
+            "sources": []
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": []
+          }
+        ]
+      },
+      {
+        "date_basis": "last_material_amended",
+        "date": "2025-09-02",
+        "memo_authority": "binding",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ],
+        "route_steps": [
+          {
+            "approver": "Line Manager",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Department Head",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Finance Director",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Chief Financial Officer",
+            "source": "POL-PROC-r2:2.4"
+          }
+        ],
+        "rules_used": [
+          "POL-PROC-r2:2.4"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 620,000 is above 30,000",
+          "POL-PROC-r2:2.2": "value 620,000 is above 150,000",
+          "POL-PROC-r2:2.3": "value 620,000 is above 500,000",
+          "LEX-ALX-01:2": "value 620,000 is above 100,000",
+          "MEM-2025-09:2": "not in force until 2025-09-10",
+          "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2025-09-02",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 620,000: Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": [
+              "POL-PROC-r2:2.4"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "None applies",
+            "sources": []
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": []
+          }
+        ]
+      },
+      {
+        "date_basis": "approved",
+        "date": "2026-03-31",
+        "memo_authority": "advisory",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ],
+        "route_steps": [
+          {
+            "approver": "Line Manager",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Department Head",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Finance Director",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Chief Financial Officer",
+            "source": "POL-PROC-r2:2.4"
+          }
+        ],
+        "rules_used": [
+          "POL-PROC-r2:2.4"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 620,000 is above 30,000",
+          "POL-PROC-r2:2.2": "value 620,000 is above 150,000",
+          "POL-PROC-r2:2.3": "value 620,000 is above 500,000",
+          "LEX-ALX-01:2": "ended on 2025-12-31",
+          "MEM-2025-09:2": "value 620,000 is above 75,000",
+          "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2026-03-31",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 620,000: Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": [
+              "POL-PROC-r2:2.4"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "None applies",
+            "sources": []
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": []
+          }
+        ]
+      },
+      {
+        "date_basis": "approved",
+        "date": "2026-03-31",
+        "memo_authority": "binding",
+        "amendment_view": null,
+        "policy_in_force": "POL-PROC-r2",
+        "route": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ],
+        "route_steps": [
+          {
+            "approver": "Line Manager",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Department Head",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Finance Director",
+            "source": "POL-PROC-r2:2.4"
+          },
+          {
+            "approver": "Chief Financial Officer",
+            "source": "POL-PROC-r2:2.4"
+          }
+        ],
+        "rules_used": [
+          "POL-PROC-r2:2.4"
+        ],
+        "rules_rejected": {
+          "POL-PROC-r2:2.1": "value 620,000 is above 30,000",
+          "POL-PROC-r2:2.2": "value 620,000 is above 150,000",
+          "POL-PROC-r2:2.3": "value 620,000 is above 500,000",
+          "LEX-ALX-01:2": "ended on 2025-12-31",
+          "MEM-2025-09:2": "value 620,000 is above 75,000",
+          "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+        },
+        "stages": [
+          {
+            "stage": "Policy in force",
+            "result": "POL-PROC-r2 on 2026-03-31",
+            "sources": []
+          },
+          {
+            "stage": "Value band",
+            "result": "EGP 620,000: Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": [
+              "POL-PROC-r2:2.4"
+            ]
+          },
+          {
+            "stage": "Exception, memo or fact",
+            "result": "None applies",
+            "sources": []
+          },
+          {
+            "stage": "Extra steps",
+            "result": "None",
+            "sources": []
+          },
+          {
+            "stage": "Result",
+            "result": "Line Manager > Department Head > Finance Director > Chief Financial Officer",
+            "sources": []
+          }
+        ]
+      }
+    ],
+    "request": {
+      "request_id": "EV-06",
+      "title": "Warehouse racking installation",
+      "site": "Cairo Head Office",
+      "category": "services",
+      "urgent": false,
+      "currency": "EGP",
+      "events": [
+        {
+          "type": "submitted",
+          "date": "2025-09-02",
+          "amount": 620000
+        }
+      ]
+    },
+    "source_check": {
+      "method": "prose, read by a model",
+      "facts": {
+        "site": {
+          "value": "Cairo Head Office",
+          "quote": "Cairo Head Office"
+        },
+        "category": {
+          "value": "services",
+          "quote": "service"
+        },
+        "urgent": {
+          "value": false,
+          "quote": "Not urgent"
+        },
+        "currency": {
+          "value": "EGP",
+          "quote": "EGP"
+        },
+        "amount": {
+          "value": 620000,
+          "quote": "620,000"
+        },
+        "submitted": {
+          "value": "2025-09-02",
+          "quote": "2 September 2025"
+        }
+      },
+      "dropped": [],
+      "problems_left": []
+    },
+    "amendments": [],
+    "memo_evidence": null,
+    "explanation": null,
+    "model_calls": [
+      {
+        "step": "read_request",
+        "recordings": [
+          "read_request-74c7dd4a30bef351"
+        ],
+        "backend": "llama.cpp",
+        "model": "Qwen3.5-9B-Q4_K_M.gguf",
+        "format_retries": 0
+      }
+    ],
+    "challenges": []
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "request_id": "EV-04",
+  "title": "Roof inspection and repair",
+  "site": "Cairo Head Office",
+  "category": "services",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-11-10",
+      "amount": 135000
+    }
+  ]
+}

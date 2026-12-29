@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-022",
+  "title": "Fire alarm maintenance",
+  "site": "Cairo Head Office",
+  "category": "services",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2026-02-16",
+      "amount": 100000
+    },
+    {
+      "type": "approved",
+      "date": "2026-02-19"
+    }
+  ]
+}

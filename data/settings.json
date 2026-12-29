@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-03-31",
+  "date_basis": "unsettled",
+  "memo_authority": "unsettled",
+  "allowed": {
+    "date_basis": [
+      "unsettled",
+      "submitted",
+      "last_amended",
+      "last_material_amended",
+      "approved"
+    ],
+    "memo_authority": [
+      "unsettled",
+      "binding",
+      "advisory"
+    ]
+  }
+}

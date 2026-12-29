@@ -1,0 +1,15 @@
+{
+  "request_id": "EV-01",
+  "title": "Replacement bearing set",
+  "site": "Alexandria Depot",
+  "category": "spare_parts",
+  "urgent": true,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-08-12",
+      "amount": 85000
+    }
+  ]
+}

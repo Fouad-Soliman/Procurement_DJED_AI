@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-014",
+  "title": "Network switches",
+  "site": "Cairo Head Office",
+  "category": "it_hardware",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-10-20",
+      "amount": 90000
+    },
+    {
+      "type": "approved",
+      "date": "2025-10-27"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-001",
+  "title": "Printer paper and toner",
+  "site": "Cairo Head Office",
+  "category": "office_supplies",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-03-04",
+      "amount": 18000
+    },
+    {
+      "type": "approved",
+      "date": "2025-03-06"
+    }
+  ]
+}

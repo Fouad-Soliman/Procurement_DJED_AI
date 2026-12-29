@@ -1,0 +1,25 @@
+{
+  "request_id": "PR-026",
+  "title": "Air conditioning maintenance",
+  "site": "Cairo Head Office",
+  "category": "services",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-06-20",
+      "amount": 45000
+    },
+    {
+      "type": "amended",
+      "date": "2025-07-03",
+      "amount": 45000,
+      "description": "Updated the service details as discussed with the supplier."
+    },
+    {
+      "type": "approved",
+      "date": "2025-07-08"
+    }
+  ]
+}

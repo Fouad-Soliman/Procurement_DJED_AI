@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-013",
+  "title": "Docking stations",
+  "site": "Cairo Head Office",
+  "category": "it_hardware",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-10-13",
+      "amount": 24000
+    },
+    {
+      "type": "approved",
+      "date": "2025-10-14"
+    }
+  ]
+}

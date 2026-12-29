@@ -1,0 +1,25 @@
+{
+  "request_id": "PR-025",
+  "title": "Translation of safety manuals",
+  "site": "Cairo Head Office",
+  "category": "services",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-06-20",
+      "amount": 45000
+    },
+    {
+      "type": "amended",
+      "date": "2025-07-03",
+      "amount": 45000,
+      "description": "Corrected a spelling mistake in the title: 'saftey' changed to 'safety'. Nothing else changed."
+    },
+    {
+      "type": "approved",
+      "date": "2025-07-08"
+    }
+  ]
+}

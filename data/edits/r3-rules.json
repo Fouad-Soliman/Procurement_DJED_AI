@@ -1,0 +1,105 @@
+{
+  "description": "Lower the upper limit of clause 2.2 from EGP 150,000 to EGP 120,000. Clause 2.3 starts where 2.2 ends, so its lower limit moves too.",
+  "doc_id": "POL-PROC-r3",
+  "rules": [
+    {
+      "rule_id": "POL-PROC-r3:2.1",
+      "doc_id": "POL-PROC-r3",
+      "clause": "2.1",
+      "kind": "base_route",
+      "when": {
+        "amount_lte": 30000
+      },
+      "effect": {
+        "route": [
+          "Line Manager"
+        ]
+      },
+      "quote": "Requests up to and including EGP 30,000 are approved by the Line Manager."
+    },
+    {
+      "rule_id": "POL-PROC-r3:2.2",
+      "doc_id": "POL-PROC-r3",
+      "clause": "2.2",
+      "kind": "base_route",
+      "when": {
+        "amount_gt": 30000,
+        "amount_lte": 120000
+      },
+      "effect": {
+        "route": [
+          "Line Manager",
+          "Department Head"
+        ]
+      },
+      "quote": "Requests above EGP 30,000 and up to and including EGP 120,000 are approved by the Line Manager, then the Department Head."
+    },
+    {
+      "rule_id": "POL-PROC-r3:2.3",
+      "doc_id": "POL-PROC-r3",
+      "clause": "2.3",
+      "kind": "base_route",
+      "when": {
+        "amount_gt": 120000,
+        "amount_lte": 500000
+      },
+      "effect": {
+        "route": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director"
+        ]
+      },
+      "quote": "Requests above EGP 120,000 and up to and including EGP 500,000 are approved by the Line Manager, then the Department Head, then the Finance Director."
+    },
+    {
+      "rule_id": "POL-PROC-r3:2.4",
+      "doc_id": "POL-PROC-r3",
+      "clause": "2.4",
+      "kind": "base_route",
+      "when": {
+        "amount_gt": 500000
+      },
+      "effect": {
+        "route": [
+          "Line Manager",
+          "Department Head",
+          "Finance Director",
+          "Chief Financial Officer"
+        ]
+      },
+      "quote": "Requests above EGP 500,000 are approved by the Line Manager, then the Department Head, then the Finance Director, then the Chief Financial Officer."
+    },
+    {
+      "rule_id": "POL-PROC-r3:3.1",
+      "doc_id": "POL-PROC-r3",
+      "clause": "3.1",
+      "kind": "additional_step",
+      "when": {
+        "category": "software"
+      },
+      "effect": {
+        "add_first": "Information Security"
+      },
+      "quote": "Software and cloud services of any value also need Information Security review before the first approval."
+    },
+    {
+      "rule_id": "POL-PROC-r3:4.1",
+      "doc_id": "POL-PROC-r3",
+      "clause": "4.1",
+      "kind": "exception_authority",
+      "when": {},
+      "effect": {},
+      "quote": "A site may operate a written exception to Section 2 if the Finance Director has signed it and it states an end date. Exceptions signed under an earlier revision continue until their stated end date."
+    },
+    {
+      "rule_id": "POL-PROC-r3:5.2",
+      "doc_id": "POL-PROC-r3",
+      "clause": "5.2",
+      "kind": "restart_on_increase",
+      "when": {},
+      "effect": {},
+      "quote": "If the value of a request increases after final approval, the request is treated as a new request submitted on the date of the increase."
+    }
+  ]
+}

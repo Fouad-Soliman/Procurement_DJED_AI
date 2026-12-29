@@ -1,0 +1,897 @@
+{
+  "last_amended": [
+    {
+      "request_id": "PR-025",
+      "title": "Translation of safety manuals",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        }
+      ],
+      "notes": [],
+      "reviewer_notes": [],
+      "readings": [
+        {
+          "date_basis": "last_amended",
+          "date": "2025-07-03",
+          "memo_authority": "advisory",
+          "amendment_view": null,
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "route_steps": [
+            {
+              "approver": "Line Manager",
+              "source": "POL-PROC-r2:2.2"
+            },
+            {
+              "approver": "Department Head",
+              "source": "POL-PROC-r2:2.2"
+            }
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 45,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 45,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 45,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          },
+          "stages": [
+            {
+              "stage": "Policy in force",
+              "result": "POL-PROC-r2 on 2025-07-03",
+              "sources": []
+            },
+            {
+              "stage": "Value band",
+              "result": "EGP 45,000: Line Manager > Department Head",
+              "sources": [
+                "POL-PROC-r2:2.2"
+              ]
+            },
+            {
+              "stage": "Exception, memo or fact",
+              "result": "None applies",
+              "sources": []
+            },
+            {
+              "stage": "Extra steps",
+              "result": "None",
+              "sources": []
+            },
+            {
+              "stage": "Result",
+              "result": "Line Manager > Department Head",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-07-03",
+          "memo_authority": "binding",
+          "amendment_view": null,
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "route_steps": [
+            {
+              "approver": "Line Manager",
+              "source": "POL-PROC-r2:2.2"
+            },
+            {
+              "approver": "Department Head",
+              "source": "POL-PROC-r2:2.2"
+            }
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 45,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 45,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 45,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          },
+          "stages": [
+            {
+              "stage": "Policy in force",
+              "result": "POL-PROC-r2 on 2025-07-03",
+              "sources": []
+            },
+            {
+              "stage": "Value band",
+              "result": "EGP 45,000: Line Manager > Department Head",
+              "sources": [
+                "POL-PROC-r2:2.2"
+              ]
+            },
+            {
+              "stage": "Exception, memo or fact",
+              "result": "None applies",
+              "sources": []
+            },
+            {
+              "stage": "Extra steps",
+              "result": "None",
+              "sources": []
+            },
+            {
+              "stage": "Result",
+              "result": "Line Manager > Department Head",
+              "sources": []
+            }
+          ]
+        }
+      ],
+      "request": {
+        "request_id": "PR-025",
+        "title": "Translation of safety manuals",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-06-20",
+            "amount": 45000
+          },
+          {
+            "type": "amended",
+            "date": "2025-07-03",
+            "amount": 45000,
+            "description": "Corrected a spelling mistake in the title: 'saftey' changed to 'safety'. Nothing else changed.",
+            "materiality": "not_material"
+          },
+          {
+            "type": "approved",
+            "date": "2025-07-08"
+          }
+        ]
+      },
+      "source_check": {
+        "method": "standard form, read by code",
+        "problems_left": []
+      },
+      "amendments": [
+        {
+          "date": "2025-07-03",
+          "label": "not_material",
+          "decided_by": "model",
+          "problems": [],
+          "reason": "The amendment only corrects a spelling error in the title without changing the item, supplier, site, category, or urgency.",
+          "quote": "Corrected a spelling mistake in the title: 'saftey' changed to 'safety'. Nothing else changed."
+        }
+      ],
+      "memo_evidence": null,
+      "explanation": null,
+      "model_calls": [
+        {
+          "step": "classify_amendment",
+          "recordings": [
+            "classify_amendment-84214bf6aee14e3a"
+          ],
+          "backend": "llama.cpp",
+          "model": "Qwen3.5-9B-Q4_K_M.gguf",
+          "format_retries": 0
+        }
+      ],
+      "challenges": []
+    },
+    {
+      "request_id": "PR-026",
+      "title": "Air conditioning maintenance",
+      "status": "decided",
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        }
+      ],
+      "notes": [
+        "It is not settled whether the amendment on 2025-07-03 was material. Both views are tried."
+      ],
+      "reviewer_notes": [],
+      "readings": [
+        {
+          "date_basis": "last_amended",
+          "date": "2025-07-03",
+          "memo_authority": "advisory",
+          "amendment_view": null,
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "route_steps": [
+            {
+              "approver": "Line Manager",
+              "source": "POL-PROC-r2:2.2"
+            },
+            {
+              "approver": "Department Head",
+              "source": "POL-PROC-r2:2.2"
+            }
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 45,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 45,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 45,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          },
+          "stages": [
+            {
+              "stage": "Policy in force",
+              "result": "POL-PROC-r2 on 2025-07-03",
+              "sources": []
+            },
+            {
+              "stage": "Value band",
+              "result": "EGP 45,000: Line Manager > Department Head",
+              "sources": [
+                "POL-PROC-r2:2.2"
+              ]
+            },
+            {
+              "stage": "Exception, memo or fact",
+              "result": "None applies",
+              "sources": []
+            },
+            {
+              "stage": "Extra steps",
+              "result": "None",
+              "sources": []
+            },
+            {
+              "stage": "Result",
+              "result": "Line Manager > Department Head",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "date_basis": "last_amended",
+          "date": "2025-07-03",
+          "memo_authority": "binding",
+          "amendment_view": null,
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "route_steps": [
+            {
+              "approver": "Line Manager",
+              "source": "POL-PROC-r2:2.2"
+            },
+            {
+              "approver": "Department Head",
+              "source": "POL-PROC-r2:2.2"
+            }
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 45,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 45,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 45,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          },
+          "stages": [
+            {
+              "stage": "Policy in force",
+              "result": "POL-PROC-r2 on 2025-07-03",
+              "sources": []
+            },
+            {
+              "stage": "Value band",
+              "result": "EGP 45,000: Line Manager > Department Head",
+              "sources": [
+                "POL-PROC-r2:2.2"
+              ]
+            },
+            {
+              "stage": "Exception, memo or fact",
+              "result": "None applies",
+              "sources": []
+            },
+            {
+              "stage": "Extra steps",
+              "result": "None",
+              "sources": []
+            },
+            {
+              "stage": "Result",
+              "result": "Line Manager > Department Head",
+              "sources": []
+            }
+          ]
+        }
+      ],
+      "request": {
+        "request_id": "PR-026",
+        "title": "Air conditioning maintenance",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-06-20",
+            "amount": 45000
+          },
+          {
+            "type": "amended",
+            "date": "2025-07-03",
+            "amount": 45000,
+            "description": "Updated the service details as discussed with the supplier.",
+            "materiality": "unclear"
+          },
+          {
+            "type": "approved",
+            "date": "2025-07-08"
+          }
+        ]
+      },
+      "source_check": {
+        "method": "standard form, read by code",
+        "problems_left": []
+      },
+      "amendments": [
+        {
+          "date": "2025-07-03",
+          "label": "unclear",
+          "decided_by": "model",
+          "problems": [],
+          "reason": "The amendment description states that service details were updated based on a discussion, but it does not specify if the nature of the service, the supplier, the site, the category, or the urgency changed. Without specific details on what was altered, it is impossible to determine if the change is material.",
+          "quote": "Updated the service details as discussed with the supplier."
+        }
+      ],
+      "memo_evidence": null,
+      "explanation": null,
+      "model_calls": [
+        {
+          "step": "classify_amendment",
+          "recordings": [
+            "classify_amendment-c6671c955c3b620d"
+          ],
+          "backend": "llama.cpp",
+          "model": "Qwen3.5-9B-Q4_K_M.gguf",
+          "format_retries": 0
+        }
+      ],
+      "challenges": []
+    }
+  ],
+  "last_material_amended": [
+    {
+      "request_id": "PR-025",
+      "title": "Translation of safety manuals",
+      "status": "decided",
+      "route": [
+        "Line Manager"
+      ],
+      "needs_answer": [],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r1:2.1",
+          "quote": "Requests up to and including EGP 50,000 are approved by the Line Manager."
+        }
+      ],
+      "notes": [],
+      "reviewer_notes": [],
+      "readings": [
+        {
+          "date_basis": "last_material_amended",
+          "date": "2025-06-20",
+          "memo_authority": "advisory",
+          "amendment_view": null,
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "route_steps": [
+            {
+              "approver": "Line Manager",
+              "source": "POL-PROC-r1:2.1"
+            }
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 45,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 45,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          },
+          "stages": [
+            {
+              "stage": "Policy in force",
+              "result": "POL-PROC-r1 on 2025-06-20",
+              "sources": []
+            },
+            {
+              "stage": "Value band",
+              "result": "EGP 45,000: Line Manager",
+              "sources": [
+                "POL-PROC-r1:2.1"
+              ]
+            },
+            {
+              "stage": "Exception, memo or fact",
+              "result": "None applies",
+              "sources": []
+            },
+            {
+              "stage": "Extra steps",
+              "result": "None",
+              "sources": []
+            },
+            {
+              "stage": "Result",
+              "result": "Line Manager",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "date_basis": "last_material_amended",
+          "date": "2025-06-20",
+          "memo_authority": "binding",
+          "amendment_view": null,
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "route_steps": [
+            {
+              "approver": "Line Manager",
+              "source": "POL-PROC-r1:2.1"
+            }
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 45,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 45,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          },
+          "stages": [
+            {
+              "stage": "Policy in force",
+              "result": "POL-PROC-r1 on 2025-06-20",
+              "sources": []
+            },
+            {
+              "stage": "Value band",
+              "result": "EGP 45,000: Line Manager",
+              "sources": [
+                "POL-PROC-r1:2.1"
+              ]
+            },
+            {
+              "stage": "Exception, memo or fact",
+              "result": "None applies",
+              "sources": []
+            },
+            {
+              "stage": "Extra steps",
+              "result": "None",
+              "sources": []
+            },
+            {
+              "stage": "Result",
+              "result": "Line Manager",
+              "sources": []
+            }
+          ]
+        }
+      ],
+      "request": {
+        "request_id": "PR-025",
+        "title": "Translation of safety manuals",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-06-20",
+            "amount": 45000
+          },
+          {
+            "type": "amended",
+            "date": "2025-07-03",
+            "amount": 45000,
+            "description": "Corrected a spelling mistake in the title: 'saftey' changed to 'safety'. Nothing else changed.",
+            "materiality": "not_material"
+          },
+          {
+            "type": "approved",
+            "date": "2025-07-08"
+          }
+        ]
+      },
+      "source_check": {
+        "method": "standard form, read by code",
+        "problems_left": []
+      },
+      "amendments": [
+        {
+          "date": "2025-07-03",
+          "label": "not_material",
+          "decided_by": "model",
+          "problems": [],
+          "reason": "The amendment only corrects a spelling error in the title without changing the item, supplier, site, category, or urgency.",
+          "quote": "Corrected a spelling mistake in the title: 'saftey' changed to 'safety'. Nothing else changed."
+        }
+      ],
+      "memo_evidence": null,
+      "explanation": null,
+      "model_calls": [
+        {
+          "step": "classify_amendment",
+          "recordings": [
+            "classify_amendment-84214bf6aee14e3a"
+          ],
+          "backend": "llama.cpp",
+          "model": "Qwen3.5-9B-Q4_K_M.gguf",
+          "format_retries": 0
+        }
+      ],
+      "challenges": []
+    },
+    {
+      "request_id": "PR-026",
+      "title": "Air conditioning maintenance",
+      "status": "disputed",
+      "route": null,
+      "needs_answer": [
+        {
+          "question": "amendment_materiality",
+          "text": "Was the amendment material, or only a correction?"
+        }
+      ],
+      "evidence": [
+        {
+          "clause": "POL-PROC-r2:2.2",
+          "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+        },
+        {
+          "clause": "POL-PROC-r1:2.1",
+          "quote": "Requests up to and including EGP 50,000 are approved by the Line Manager."
+        }
+      ],
+      "notes": [
+        "It is not settled whether the amendment on 2025-07-03 was material. Both views are tried."
+      ],
+      "reviewer_notes": [],
+      "readings": [
+        {
+          "date_basis": "last_material_amended",
+          "date": "2025-07-03",
+          "memo_authority": "advisory",
+          "amendment_view": "material",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "route_steps": [
+            {
+              "approver": "Line Manager",
+              "source": "POL-PROC-r2:2.2"
+            },
+            {
+              "approver": "Department Head",
+              "source": "POL-PROC-r2:2.2"
+            }
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 45,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 45,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 45,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          },
+          "stages": [
+            {
+              "stage": "Policy in force",
+              "result": "POL-PROC-r2 on 2025-07-03",
+              "sources": []
+            },
+            {
+              "stage": "Value band",
+              "result": "EGP 45,000: Line Manager > Department Head",
+              "sources": [
+                "POL-PROC-r2:2.2"
+              ]
+            },
+            {
+              "stage": "Exception, memo or fact",
+              "result": "None applies",
+              "sources": []
+            },
+            {
+              "stage": "Extra steps",
+              "result": "None",
+              "sources": []
+            },
+            {
+              "stage": "Result",
+              "result": "Line Manager > Department Head",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "date_basis": "last_material_amended",
+          "date": "2025-07-03",
+          "memo_authority": "binding",
+          "amendment_view": "material",
+          "policy_in_force": "POL-PROC-r2",
+          "route": [
+            "Line Manager",
+            "Department Head"
+          ],
+          "route_steps": [
+            {
+              "approver": "Line Manager",
+              "source": "POL-PROC-r2:2.2"
+            },
+            {
+              "approver": "Department Head",
+              "source": "POL-PROC-r2:2.2"
+            }
+          ],
+          "rules_used": [
+            "POL-PROC-r2:2.2"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r2:2.1": "value 45,000 is above 30,000",
+            "POL-PROC-r2:2.3": "value 45,000 is not above 150,000",
+            "POL-PROC-r2:2.4": "value 45,000 is not above 500,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r2:3.1": "category is \"services\", rule needs \"software\""
+          },
+          "stages": [
+            {
+              "stage": "Policy in force",
+              "result": "POL-PROC-r2 on 2025-07-03",
+              "sources": []
+            },
+            {
+              "stage": "Value band",
+              "result": "EGP 45,000: Line Manager > Department Head",
+              "sources": [
+                "POL-PROC-r2:2.2"
+              ]
+            },
+            {
+              "stage": "Exception, memo or fact",
+              "result": "None applies",
+              "sources": []
+            },
+            {
+              "stage": "Extra steps",
+              "result": "None",
+              "sources": []
+            },
+            {
+              "stage": "Result",
+              "result": "Line Manager > Department Head",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "date_basis": "last_material_amended",
+          "date": "2025-06-20",
+          "memo_authority": "advisory",
+          "amendment_view": "not_material",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "route_steps": [
+            {
+              "approver": "Line Manager",
+              "source": "POL-PROC-r1:2.1"
+            }
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 45,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 45,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          },
+          "stages": [
+            {
+              "stage": "Policy in force",
+              "result": "POL-PROC-r1 on 2025-06-20",
+              "sources": []
+            },
+            {
+              "stage": "Value band",
+              "result": "EGP 45,000: Line Manager",
+              "sources": [
+                "POL-PROC-r1:2.1"
+              ]
+            },
+            {
+              "stage": "Exception, memo or fact",
+              "result": "None applies",
+              "sources": []
+            },
+            {
+              "stage": "Extra steps",
+              "result": "None",
+              "sources": []
+            },
+            {
+              "stage": "Result",
+              "result": "Line Manager",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "date_basis": "last_material_amended",
+          "date": "2025-06-20",
+          "memo_authority": "binding",
+          "amendment_view": "not_material",
+          "policy_in_force": "POL-PROC-r1",
+          "route": [
+            "Line Manager"
+          ],
+          "route_steps": [
+            {
+              "approver": "Line Manager",
+              "source": "POL-PROC-r1:2.1"
+            }
+          ],
+          "rules_used": [
+            "POL-PROC-r1:2.1"
+          ],
+          "rules_rejected": {
+            "POL-PROC-r1:2.2": "value 45,000 is not above 50,000",
+            "POL-PROC-r1:2.3": "value 45,000 is not above 250,000",
+            "LEX-ALX-01:2": "site is \"Cairo Head Office\", rule needs \"Alexandria Depot\"",
+            "MEM-2025-09:2": "not in force until 2025-09-10",
+            "POL-PROC-r1:3.1": "category is \"services\", rule needs \"software\""
+          },
+          "stages": [
+            {
+              "stage": "Policy in force",
+              "result": "POL-PROC-r1 on 2025-06-20",
+              "sources": []
+            },
+            {
+              "stage": "Value band",
+              "result": "EGP 45,000: Line Manager",
+              "sources": [
+                "POL-PROC-r1:2.1"
+              ]
+            },
+            {
+              "stage": "Exception, memo or fact",
+              "result": "None applies",
+              "sources": []
+            },
+            {
+              "stage": "Extra steps",
+              "result": "None",
+              "sources": []
+            },
+            {
+              "stage": "Result",
+              "result": "Line Manager",
+              "sources": []
+            }
+          ]
+        }
+      ],
+      "request": {
+        "request_id": "PR-026",
+        "title": "Air conditioning maintenance",
+        "site": "Cairo Head Office",
+        "category": "services",
+        "urgent": false,
+        "currency": "EGP",
+        "events": [
+          {
+            "type": "submitted",
+            "date": "2025-06-20",
+            "amount": 45000
+          },
+          {
+            "type": "amended",
+            "date": "2025-07-03",
+            "amount": 45000,
+            "description": "Updated the service details as discussed with the supplier.",
+            "materiality": "unclear"
+          },
+          {
+            "type": "approved",
+            "date": "2025-07-08"
+          }
+        ]
+      },
+      "source_check": {
+        "method": "standard form, read by code",
+        "problems_left": []
+      },
+      "amendments": [
+        {
+          "date": "2025-07-03",
+          "label": "unclear",
+          "decided_by": "model",
+          "problems": [],
+          "reason": "The amendment description states that service details were updated based on a discussion, but it does not specify if the nature of the service, the supplier, the site, the category, or the urgency changed. Without specific details on what was altered, it is impossible to determine if the change is material.",
+          "quote": "Updated the service details as discussed with the supplier."
+        }
+      ],
+      "memo_evidence": null,
+      "explanation": null,
+      "model_calls": [
+        {
+          "step": "classify_amendment",
+          "recordings": [
+            "classify_amendment-c6671c955c3b620d"
+          ],
+          "backend": "llama.cpp",
+          "model": "Qwen3.5-9B-Q4_K_M.gguf",
+          "format_retries": 0
+        }
+      ],
+      "challenges": []
+    }
+  ]
+}

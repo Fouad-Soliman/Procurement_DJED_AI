@@ -1,0 +1,15 @@
+{
+  "request_id": "PR-023",
+  "title": "Drainage survey and works",
+  "site": "Cairo Head Office",
+  "category": "services",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2026-03-16",
+      "amount": 135000
+    }
+  ]
+}

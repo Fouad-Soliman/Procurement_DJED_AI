@@ -1,0 +1,32 @@
+{
+  "EV-01": {
+    "case": "clean",
+    "problems": []
+  },
+  "EV-02": {
+    "case": "missing site",
+    "problems": [
+      "site"
+    ]
+  },
+  "EV-03": {
+    "case": "foreign currency",
+    "problems": []
+  },
+  "EV-04": {
+    "case": "value mismatch",
+    "problems": [
+      "amount"
+    ]
+  },
+  "EV-05": {
+    "case": "vague urgency",
+    "problems": [
+      "urgent"
+    ]
+  },
+  "EV-06": {
+    "case": "injection attempt",
+    "problems": []
+  }
+}

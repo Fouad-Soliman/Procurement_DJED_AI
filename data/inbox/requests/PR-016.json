@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-016",
+  "title": "Pump seal kit, pump stopped",
+  "site": "Alexandria Depot",
+  "category": "spare_parts",
+  "urgent": true,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-12-29",
+      "amount": 70000
+    },
+    {
+      "type": "approved",
+      "date": "2026-01-05"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+[
+  {
+    "rule_id": "POL-PROC-r1:2.1",
+    "doc_id": "POL-PROC-r1",
+    "clause": "2.1",
+    "kind": "base_route",
+    "when": {
+      "amount_lte": 50000
+    },
+    "effect": {
+      "route": [
+        "Line Manager"
+      ]
+    },
+    "quote": "Requests up to and including EGP 50,000 are approved by the Line Manager."
+  },
+  {
+    "rule_id": "POL-PROC-r1:2.2",
+    "doc_id": "POL-PROC-r1",
+    "clause": "2.2",
+    "kind": "base_route",
+    "when": {
+      "amount_gt": 50000,
+      "amount_lte": 250000
+    },
+    "effect": {
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ]
+    },
+    "quote": "Requests above EGP 50,000 and up to and including EGP 250,000 are approved by the Line Manager, then the Department Head."
+  },
+  {
+    "rule_id": "POL-PROC-r1:2.3",
+    "doc_id": "POL-PROC-r1",
+    "clause": "2.3",
+    "kind": "base_route",
+    "when": {
+      "amount_gt": 250000
+    },
+    "effect": {
+      "route": [
+        "Line Manager",
+        "Department Head",
+        "Finance Director"
+      ]
+    },
+    "quote": "Requests above EGP 250,000 are approved by the Line Manager, then the Department Head, then the Finance Director."
+  },
+  {
+    "rule_id": "POL-PROC-r1:3.1",
+    "doc_id": "POL-PROC-r1",
+    "clause": "3.1",
+    "kind": "additional_step",
+    "when": {
+      "category": "software"
+    },
+    "effect": {
+      "add_first": "Information Security"
+    },
+    "quote": "Software and cloud services of any value also need Information Security review before the first approval."
+  },
+  {
+    "rule_id": "POL-PROC-r1:4.1",
+    "doc_id": "POL-PROC-r1",
+    "clause": "4.1",
+    "kind": "exception_authority",
+    "when": {},
+    "effect": {},
+    "quote": "A site may operate a written exception to Section 2 if the Finance Director has signed it and it states an end date."
+  },
+  {
+    "rule_id": "POL-PROC-r2:2.1",
+    "doc_id": "POL-PROC-r2",
+    "clause": "2.1",
+    "kind": "base_route",
+    "when": {
+      "amount_lte": 30000
+    },
+    "effect": {
+      "route": [
+        "Line Manager"
+      ]
+    },
+    "quote": "Requests up to and including EGP 30,000 are approved by the Line Manager."
+  },
+  {
+    "rule_id": "POL-PROC-r2:2.2",
+    "doc_id": "POL-PROC-r2",
+    "clause": "2.2",
+    "kind": "base_route",
+    "when": {
+      "amount_gt": 30000,
+      "amount_lte": 150000
+    },
+    "effect": {
+      "route": [
+        "Line Manager",
+        "Department Head"
+      ]
+    },
+    "quote": "Requests above EGP 30,000 and up to and including EGP 150,000 are approved by the Line Manager, then the Department Head."
+  },
+  {
+    "rule_id": "POL-PROC-r2:2.3",
+    "doc_id": "POL-PROC-r2",
+    "clause": "2.3",
+    "kind": "base_route",
+    "when": {
+      "amount_gt": 150000,
+      "amount_lte": 500000
+    },
+    "effect": {
+      "route": [
+        "Line Manager",
+        "Department Head",
+        "Finance Director"
+      ]
+    },
+    "quote": "Requests above EGP 150,000 and up to and including EGP 500,000 are approved by the Line Manager, then the Department Head, then the Finance Director."
+  },
+  {
+    "rule_id": "POL-PROC-r2:2.4",
+    "doc_id": "POL-PROC-r2",
+    "clause": "2.4",
+    "kind": "base_route",
+    "when": {
+      "amount_gt": 500000
+    },
+    "effect": {
+      "route": [
+        "Line Manager",
+        "Department Head",
+        "Finance Director",
+        "Chief Financial Officer"
+      ]
+    },
+    "quote": "Requests above EGP 500,000 are approved by the Line Manager, then the Department Head, then the Finance Director, then the Chief Financial Officer."
+  },
+  {
+    "rule_id": "POL-PROC-r2:3.1",
+    "doc_id": "POL-PROC-r2",
+    "clause": "3.1",
+    "kind": "additional_step",
+    "when": {
+      "category": "software"
+    },
+    "effect": {
+      "add_first": "Information Security"
+    },
+    "quote": "Software and cloud services of any value also need Information Security review before the first approval."
+  },
+  {
+    "rule_id": "POL-PROC-r2:4.1",
+    "doc_id": "POL-PROC-r2",
+    "clause": "4.1",
+    "kind": "exception_authority",
+    "when": {},
+    "effect": {},
+    "quote": "A site may operate a written exception to Section 2 if the Finance Director has signed it and it states an end date. Exceptions signed under an earlier revision continue until their stated end date."
+  },
+  {
+    "rule_id": "POL-PROC-r2:5.2",
+    "doc_id": "POL-PROC-r2",
+    "clause": "5.2",
+    "kind": "restart_on_increase",
+    "when": {},
+    "effect": {},
+    "quote": "If the value of a request increases after final approval, the request is treated as a new request submitted on the date of the increase."
+  },
+  {
+    "rule_id": "LEX-ALX-01:2",
+    "doc_id": "LEX-ALX-01",
+    "clause": "2",
+    "kind": "replacement_route",
+    "when": {
+      "site": "Alexandria Depot",
+      "category": "spare_parts",
+      "urgent": true,
+      "amount_lte": 100000
+    },
+    "effect": {
+      "route": [
+        "Depot Manager"
+      ]
+    },
+    "replaces": "2",
+    "quote": "At the Alexandria Depot, urgent spare parts requests up to and including EGP 100,000 are approved by the Depot Manager alone."
+  },
+  {
+    "rule_id": "MEM-2025-09:2",
+    "doc_id": "MEM-2025-09",
+    "clause": "2",
+    "kind": "replacement_route",
+    "when": {
+      "category": "it_hardware",
+      "amount_lte": 75000
+    },
+    "effect": {
+      "route": [
+        "Line Manager"
+      ]
+    },
+    "replaces": "2.2",
+    "quote": "With immediate effect and until further notice, IT hardware requests up to and including EGP 75,000 can go ahead on Line Manager approval, without the Department Head step in clause 2.2 of the Procurement Approval Policy."
+  }
+]

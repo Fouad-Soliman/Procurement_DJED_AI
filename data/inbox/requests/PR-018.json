@@ -1,0 +1,25 @@
+{
+  "request_id": "PR-018",
+  "title": "Office relocation support",
+  "site": "Cairo Head Office",
+  "category": "services",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-08-04",
+      "amount": 28000
+    },
+    {
+      "type": "approved",
+      "date": "2025-08-06"
+    },
+    {
+      "type": "amended",
+      "date": "2025-08-25",
+      "amount": 90000,
+      "description": "Second moving day added after approval."
+    }
+  ]
+}

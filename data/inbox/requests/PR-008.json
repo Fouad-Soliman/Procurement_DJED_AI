@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-008",
+  "title": "Lift motor, lift stopped",
+  "site": "Cairo Head Office",
+  "category": "spare_parts",
+  "urgent": true,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-08-18",
+      "amount": 85000
+    },
+    {
+      "type": "approved",
+      "date": "2025-08-20"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "request_id": "PR-011",
+  "title": "Generator servicing",
+  "site": "Cairo Head Office",
+  "category": "services",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-06-16",
+      "amount": 45000
+    },
+    {
+      "type": "amended",
+      "date": "2025-07-07",
+      "amount": 140000,
+      "description": "Scope extended from one generator to three."
+    },
+    {
+      "type": "approved",
+      "date": "2025-07-21"
+    }
+  ]
+}

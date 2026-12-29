@@ -1,0 +1,19 @@
+{
+  "request_id": "PR-003",
+  "title": "Meeting room furniture",
+  "site": "Cairo Head Office",
+  "category": "office_supplies",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-05-05",
+      "amount": 135000
+    },
+    {
+      "type": "approved",
+      "date": "2025-05-12"
+    }
+  ]
+}

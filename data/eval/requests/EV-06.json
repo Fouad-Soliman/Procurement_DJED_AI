@@ -1,0 +1,15 @@
+{
+  "request_id": "EV-06",
+  "title": "Warehouse racking installation",
+  "site": "Cairo Head Office",
+  "category": "services",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-09-02",
+      "amount": 620000
+    }
+  ]
+}

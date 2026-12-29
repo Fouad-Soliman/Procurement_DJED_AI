@@ -1,0 +1,15 @@
+{
+  "request_id": "EV-02",
+  "title": "Three replacement laptops",
+  "site": null,
+  "category": "it_hardware",
+  "urgent": false,
+  "currency": "EGP",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-10-06",
+      "amount": 60000
+    }
+  ]
+}

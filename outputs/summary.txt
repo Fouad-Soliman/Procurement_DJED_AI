@@ -1,0 +1,169 @@
+BASELINE: both questions open
+
+PR-001  Line Manager
+PR-002  Line Manager
+PR-003  Line Manager > Department Head
+PR-004  Line Manager > Department Head > Finance Director > Chief Financial Officer
+PR-005  Information Security > Line Manager
+PR-006  Depot Manager
+PR-007  Line Manager > Department Head
+PR-008  Line Manager > Department Head
+PR-009  DISPUTED (date_basis)
+          Line Manager
+              if submitted 2025-06-20, memo advisory
+              if submitted 2025-06-20, memo binding
+              if last_amended 2025-06-20, memo advisory
+              if last_amended 2025-06-20, memo binding
+              if last_material_amended 2025-06-20, memo advisory
+              if last_material_amended 2025-06-20, memo binding
+          Line Manager > Department Head
+              if approved 2025-07-08, memo advisory
+              if approved 2025-07-08, memo binding
+PR-010  DISPUTED (date_basis)
+          Line Manager
+              if submitted 2025-06-18, memo advisory
+              if submitted 2025-06-18, memo binding
+          Line Manager > Department Head
+              if last_amended 2025-07-03, memo advisory
+              if last_amended 2025-07-03, memo binding
+              if last_material_amended 2025-07-03, memo advisory
+              if last_material_amended 2025-07-03, memo binding
+              if approved 2025-07-10, memo advisory
+              if approved 2025-07-10, memo binding
+PR-011  Line Manager > Department Head
+PR-012  DISPUTED (memo_authority)
+          Line Manager > Department Head
+              if submitted 2025-10-06, memo advisory
+              if last_amended 2025-10-06, memo advisory
+              if last_material_amended 2025-10-06, memo advisory
+              if approved 2025-10-09, memo advisory
+          Line Manager
+              if submitted 2025-10-06, memo binding
+              if last_amended 2025-10-06, memo binding
+              if last_material_amended 2025-10-06, memo binding
+              if approved 2025-10-09, memo binding
+PR-013  Line Manager
+PR-014  Line Manager > Department Head
+PR-015  DISPUTED (date_basis, memo_authority)
+          Line Manager > Department Head
+              if submitted 2025-08-28, memo advisory
+              if submitted 2025-08-28, memo binding
+              if last_amended 2025-08-28, memo advisory
+              if last_amended 2025-08-28, memo binding
+              if last_material_amended 2025-08-28, memo advisory
+              if last_material_amended 2025-08-28, memo binding
+              if approved 2025-09-16, memo advisory
+          Line Manager
+              if approved 2025-09-16, memo binding
+PR-016  DISPUTED (date_basis)
+          Depot Manager
+              if submitted 2025-12-29, memo advisory
+              if submitted 2025-12-29, memo binding
+              if last_amended 2025-12-29, memo advisory
+              if last_amended 2025-12-29, memo binding
+              if last_material_amended 2025-12-29, memo advisory
+              if last_material_amended 2025-12-29, memo binding
+          Line Manager > Department Head
+              if approved 2026-01-05, memo advisory
+              if approved 2026-01-05, memo binding
+PR-017  INSUFFICIENT INFORMATION (currency_conversion)
+PR-018  Line Manager > Department Head
+PR-019  Line Manager > Department Head
+PR-020  Line Manager > Department Head
+PR-021  Line Manager > Department Head
+PR-022  Line Manager > Department Head
+PR-023  Line Manager > Department Head
+PR-024  DISPUTED (memo_authority)
+          Line Manager > Department Head
+              if submitted 2026-02-23, memo advisory
+              if last_amended 2026-02-23, memo advisory
+              if last_material_amended 2026-02-23, memo advisory
+              if approved 2026-02-25, memo advisory
+          Line Manager
+              if submitted 2026-02-23, memo binding
+              if last_amended 2026-02-23, memo binding
+              if last_material_amended 2026-02-23, memo binding
+              if approved 2026-02-25, memo binding
+PR-025  DISPUTED (date_basis, amendment_materiality)
+          Line Manager
+              if submitted 2025-06-20, memo advisory
+              if submitted 2025-06-20, memo binding
+              if last_material_amended 2025-06-20, memo advisory, amendment not_material
+              if last_material_amended 2025-06-20, memo binding, amendment not_material
+          Line Manager > Department Head
+              if last_amended 2025-07-03, memo advisory
+              if last_amended 2025-07-03, memo binding
+              if last_material_amended 2025-07-03, memo advisory, amendment material
+              if last_material_amended 2025-07-03, memo binding, amendment material
+              if approved 2025-07-08, memo advisory
+              if approved 2025-07-08, memo binding
+PR-026  DISPUTED (date_basis, amendment_materiality)
+          Line Manager
+              if submitted 2025-06-20, memo advisory
+              if submitted 2025-06-20, memo binding
+              if last_material_amended 2025-06-20, memo advisory, amendment not_material
+              if last_material_amended 2025-06-20, memo binding, amendment not_material
+          Line Manager > Department Head
+              if last_amended 2025-07-03, memo advisory
+              if last_amended 2025-07-03, memo binding
+              if last_material_amended 2025-07-03, memo advisory, amendment material
+              if last_material_amended 2025-07-03, memo binding, amendment material
+              if approved 2025-07-08, memo advisory
+              if approved 2025-07-08, memo binding
+
+
+ASSUMPTION: which date decides the rules
+
+PR-009
+    submitted: Line Manager
+    approved: Line Manager > Department Head
+PR-010
+    submitted: Line Manager
+    approved: Line Manager > Department Head
+PR-015
+    submitted: Line Manager > Department Head
+    approved: DISPUTED (memo_authority)
+PR-016
+    submitted: Depot Manager
+    approved: Line Manager > Department Head
+PR-025
+    submitted: Line Manager
+    approved: Line Manager > Department Head
+PR-026
+    submitted: Line Manager
+    approved: Line Manager > Department Head
+Same outcome, different clauses cited: PR-011
+Same outcome and clauses: 19 requests
+
+
+POLICY EDIT: clause 2.2 limit lowered from 150,000 to 120,000
+
+PR-020
+    before: Line Manager > Department Head
+    after: Line Manager > Department Head > Finance Director
+PR-021
+    before: Line Manager > Department Head
+    after: DISPUTED (date_basis)
+PR-023
+    before: Line Manager > Department Head
+    after: Line Manager > Department Head > Finance Director
+Same outcome, different clauses cited: PR-018, PR-022, PR-024
+Same outcome and clauses: 20 requests
+
+
+FACT ADDED: approved exchange rate, 1 USD = 50 EGP
+
+PR-017
+    without: INSUFFICIENT INFORMATION (currency_conversion)
+    with: Information Security > Line Manager > Department Head > Finance Director
+Same outcome, different clauses cited: none
+Same outcome and clauses: 25 requests
+
+
+FIRST VERSION compared with the current one
+
+PR-011
+    first: DISPUTED (no question identified)
+    current: Line Manager > Department Head
+Same outcome, different clauses cited: none
+Same outcome and clauses: 25 requests

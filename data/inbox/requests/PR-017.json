@@ -1,0 +1,15 @@
+{
+  "request_id": "PR-017",
+  "title": "Cloud monitoring subscription",
+  "site": "Cairo Head Office",
+  "category": "software",
+  "urgent": false,
+  "currency": "USD",
+  "events": [
+    {
+      "type": "submitted",
+      "date": "2025-11-03",
+      "amount": 4000
+    }
+  ]
+}
