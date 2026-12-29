@@ -70,14 +70,7 @@ A fact is something the documents do not say: an extra approver, a replacement r
 
 ## Choices made
 
-- One date basis applies to all documents, including the exception and the memo.
-- The route uses the latest value of the request. The date basis only selects the rules.
-- With no amendment, the amendment dates are the submission date. With no approval yet, the approval date is `as_of`, 31 March 2026.
-- **An amendment is material** if it changes the value, what is bought, the supplier, site, category or urgency. A spelling or formatting fix is not. This definition is ours. The policy does not give one.
-- If the value rises after approval, clause 5.2 makes it a new request submitted on that date.
-- "With immediate effect" in the memo means its issue date. If the memo is binding, it also applies to clause 2.2 of Revision 3.
-- An exception, memo or fact replaces only the clause or section it names. Information Security review still applies.
-- An exchange rate must cover every date being tried, or the request is still declined.
+The [README](../README.md#decisions-and-assumptions) lists every decision and assumption.
 
 ## The data
 

@@ -50,7 +50,7 @@ Run the tests with `python -m unittest`, and check the data with `python validat
 
 ## What goes in
 
-Another system is assumed to read the PDFs. For each policy and each purchase request it gives a `.md` with the text and a `.json` with the data. If the two disagree, or a fact is missing, a person is asked. Nothing is guessed. [docs/DESIGN.md](docs/DESIGN.md) has the full contract and every assumption.
+Another system is assumed to read the PDFs. For each policy and each purchase request it gives a `.md` with the text and a `.json` with the data. If the two disagree, or a fact is missing, a person is asked. Nothing is guessed. [docs/DESIGN.md](docs/DESIGN.md) has the full contract.
 
 ## How it decides
 
@@ -61,6 +61,35 @@ The team has not settled which date decides the rules, or whether the memo is bi
 | Decided | Every combination gives the same route | 17 |
 | Disputed | The routes differ | 8 |
 | Insufficient information | The documents or the request do not cover the case | 1 |
+
+## Decisions and assumptions
+
+**Decisions**
+
+| Decision | Why |
+|---|---|
+| The AI reads and explains, a person approves, and rules decide | Asked to decide alone, the same model got 14 of 26 right |
+| Try every combination of the open questions | Picking one would be a guess |
+| Treat "was this amendment material?" as an open question | A typo fix should not silently change which policy applies |
+| Check every quote, amount and approver from the AI with code | A wrong citation looks as convincing as a right one |
+| Use an added fact only after a person approves it, and never cite it as policy | Readers can tell what the policy says from what someone added |
+| Save every AI answer | The run can be repeated with no key, model or network |
+| Try each OpenRouter key, then a local llama.cpp model | One failing service does not stop the work |
+| Use LangGraph for the two workflows | They pause for a person, retry with the problems found, and take different paths |
+| Run the batch on handwritten rules and score the AI drafts against them | The drafts are measured against a reference they did not produce |
+
+**Assumptions**
+
+- Another system turns each PDF into a `.md` and a `.json`. If they disagree, a person decides which is right.
+- One date basis applies to all documents, including the exception and the memo.
+- The route uses the latest value of the request. The date basis only selects the rules.
+- With no amendment, the amendment dates are the submission date. With no approval yet, the approval date is `as_of`, 31 March 2026.
+- **An amendment is material** if it changes the value, what is bought, the supplier, site, category or urgency. A spelling or formatting fix is not. This definition is ours. The policy does not give one.
+- If the value rises after approval, clause 5.2 makes it a new request submitted on that date.
+- "With immediate effect" in the memo means its issue date. If the memo is binding, it also applies to clause 2.2 of Revision 3.
+- An exception, memo or fact replaces only the clause or section it names. Information Security review still applies.
+- An added fact has no priority over a clause. If both replace the same clause, the engine declines.
+- An exchange rate must cover every date being tried, or the request is still declined.
 
 ## Where it declines to decide
 
@@ -135,9 +164,14 @@ If you change a prompt or a document, run `python main.py --record` to save new 
 
 ## Use of AI
 
-The code, data and documents were drafted with an AI assistant.
+The code, data and documents were drafted with an AI assistant. The AI steps themselves use a separate model. One of its suggestions was checked independently and corrected:
 
-**TODO before submitting:** describe one AI suggestion you checked yourself, what you observed, and what you kept or corrected.
+- **Suggestion:** a draft of the Revision 2 rules, which passed every automatic check.
+- **Check:** compare it with the handwritten rules and the text of the policy.
+- **Observed:** clause 5.2 was missing. It says that a value increase after approval makes a new request, so PR-018 depends on it. The checks cannot tell when a clause is wrongly treated as having no rule.
+- **Corrected:** the prompt was improved, and the import page now lists every skipped clause for a person to read. The current draft includes clause 5.2. **Kept:** the drafting step, with a person approving the result.
+
+The first run is recorded in [docs/first-ai-run.md](docs/first-ai-run.md).
 
 ## Limits
 
