@@ -12,6 +12,10 @@ So the work is split three ways:
 | Person | Approves rules and facts, fills in missing facts, settles questions | |
 | Rule engine | Works out the route under every open reading | Guesses |
 
+![From the incoming files to the audit record](images/full-flow.png)
+
+<details><summary>Diagram source</summary>
+
 ```mermaid
 flowchart LR
     UP["Upstream system<br/>PDF to .md + .json"] --> P["Policy pair"] & R["Request pair"]
@@ -21,6 +25,8 @@ flowchart LR
     K --> A["Label amendments"] --> E
     E --> D["Decided, disputed or<br/>insufficient information"] --> T["AI explains"] --> V["Citation checks"] --> O["Audit record"]
 ```
+
+</details>
 
 ## Input contract
 
@@ -76,6 +82,50 @@ A fact is something the documents do not say: an extra approver, a replacement r
 ## The data
 
 The company is the fictional Karnak Industrial Services, with a Cairo head office and an Alexandria depot.
+
+![How the data files connect](images/data-files.png)
+
+<details><summary>Diagram source</summary>
+
+```mermaid
+flowchart LR
+    subgraph IN["Inputs, one .md and one .json each"]
+        PO["inbox/policies/<br/>5 policy documents"]
+        RE["inbox/requests/<br/>26 requests"]
+        EV["eval/requests/<br/>6 written as free text"]
+    end
+    subgraph APP["Rules in use"]
+        RU["rules.json<br/>handwritten rules, also used<br/>to score the AI drafts"]
+        PB["published.json<br/>which documents are in force"]
+        WS["workspace/<br/>policies and facts approved<br/>in the interface, not committed"]
+    end
+    SE["settings.json<br/>open questions and as_of date"]
+    ED["edits/r3-rules.json<br/>handwritten Revision 3 rules"]
+    AP["approvals.json<br/>made-up approvals for the demo"]
+    REC["recordings/<br/>saved AI answers"]
+    PO & RE & EV --> AI["AI steps<br/>draft, read, label, explain"]
+    REC -- "replayed offline" --> AI
+    AI -- "facts read, amendment labels,<br/>approved drafts" --> E["Rule engine"]
+    AI -- "explanations and scores" --> OUT
+    PO & RE & RU & PB & SE --> E
+    WS -. "interface only" .-> E
+    ED -. "policy edit only" .-> E
+    AP -. "demo run only" .-> E
+    E --> OUT["outputs/<br/>decisions, AI results,<br/>evaluation.md"]
+    X["expected/<br/>handwritten answers"] --> T["Tests and scoring only"]
+    classDef person fill:#dff5e6,stroke:#2f9e5b,color:#123d24
+    classDef code fill:#e2eefc,stroke:#257de0,color:#14233b
+    classDef ai fill:#ede4ff,stroke:#7a4fd0,color:#2b1a55
+    classDef test fill:#f3f3f3,stroke:#888,color:#333,stroke-dasharray:4 3
+    class WS person
+    class E code
+    class AI ai
+    class X,T test
+```
+
+</details>
+
+In the repeatable run, the engine uses the handwritten rules, and the AI drafts are scored against them. A policy imported in the interface uses the drafted rules once a person approves them.
 
 | Route | Revision 1, from 1 Jan 2025 | Revision 2, from 1 Jul 2025 | Revision 3 (edit), from 1 Feb 2026 |
 |---|---|---|---|

@@ -4,12 +4,18 @@ This prototype reviews purchase requests against policies that change over time.
 
 **The AI reads and explains. A person approves. Plain rules decide.** No model can choose a request's route.
 
+![The process in one line](docs/images/overview.png)
+
+<details><summary>Diagram source</summary>
+
 ```mermaid
 flowchart LR
     A["AI drafts rules<br/>and reads requests"] --> B["Code checks"] --> C["Person approves"] --> D["Rule engine decides"] --> E["AI explains"] --> F["Code checks citations"]
     classDef ai fill:#ede4ff,stroke:#7a4fd0,color:#2b1a55
     class A,E ai
 ```
+
+</details>
 
 [docs/TWO_VERSIONS.md](docs/TWO_VERSIONS.md) compares this with the first, rules-only version.
 

@@ -9,6 +9,10 @@ The first 24 requests get the same result in both.
 
 ## The shared problem
 
+![The documents, the request dates and the two open questions](images/shared-problem.png)
+
+<details><summary>Diagram source</summary>
+
 ```mermaid
 flowchart LR
     subgraph DOCS["Documents"]
@@ -25,9 +29,15 @@ flowchart LR
     Q --> Q2["Open question 2<br/>Is the memo binding?"]
 ```
 
+</details>
+
 The team has not answered either question. So both versions try every combination. If all give the same route, the request is decided. If not, it is disputed and a person must settle it.
 
 ## Version 1: rules only
+
+![How version 1 works](images/version-1.png)
+
+<details><summary>Diagram source</summary>
 
 ```mermaid
 flowchart TD
@@ -43,6 +53,8 @@ flowchart TD
     OK & DIS & INS --> REC["Record: quotes, every combination,<br/>rejected rules, file hashes"]
 ```
 
+</details>
+
 **Good at:** simple, fast, exact, and needs no packages.
 
 **Weak at:** someone must write every rule by hand, requests must already be clean, and a typo fix counts as a real amendment.
@@ -50,6 +62,10 @@ flowchart TD
 ## Version 2: with AI
 
 Purple is AI, green is a person, blue is plain code.
+
+![How version 2 works, with AI, person and code steps](images/version-2.png)
+
+<details><summary>Diagram source</summary>
 
 ```mermaid
 flowchart TD
@@ -84,9 +100,15 @@ flowchart TD
     class CH1,CH2,CH3,E,RES,REC code
 ```
 
+</details>
+
 No AI step has an arrow that picks a route. The AI works before the engine, to prepare its inputs, and after it, to explain the result.
 
 ### If a model fails
+
+![What happens if a model fails](images/model-fallback.png)
+
+<details><summary>Diagram source</summary>
 
 ```mermaid
 flowchart LR
@@ -100,7 +122,13 @@ flowchart LR
     L -- "fails" --> X["Clear error listing<br/>what was tried"]
 ```
 
+</details>
+
 ### A fact added by a person
+
+![How an added fact is approved](images/added-fact.png)
+
+<details><summary>Diagram source</summary>
 
 ```mermaid
 stateDiagram-v2
@@ -112,6 +140,8 @@ stateDiagram-v2
     Revoked --> [*]
     note right of Approved: Only here does the engine use it
 ```
+
+</details>
 
 ## Side by side
 
@@ -134,11 +164,17 @@ stateDiagram-v2
 
 PR-025 is for EGP 45,000. It was submitted on 20 June 2025, had a spelling mistake fixed on 3 July, and was approved on 8 July. Revision 2 began on 1 July.
 
+![The same request in both versions](images/same-request.png)
+
+<details><summary>Diagram source</summary>
+
 ```mermaid
 flowchart LR
     T["Typo fixed on 3 July"] --> V1["Version 1's logic<br/>last amendment is 3 July"] --> R1["Revision 2 applies<br/>Line Manager, Department Head"]
     T --> V2["Version 2, material amendments only<br/>AI: not material, quoting the text"] --> R2["Revision 1 applies<br/>Line Manager"]
 ```
+
+</details>
 
 This is the result when the team chooses the amendment date. While the date is unsettled, PR-025 stays disputed, and version 2 does not pretend otherwise.
 
