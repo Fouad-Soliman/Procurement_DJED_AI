@@ -11,6 +11,7 @@ os.environ["PROCUREMENT_WORKSPACE"] = WORK
 
 from streamlit.testing.v1 import AppTest
 
+import app_import
 import engine
 from ai import facts, policy_graph
 from tests.test_ai import Scripted, drafts
@@ -37,7 +38,12 @@ def press(app, label):
 
 class Case(unittest.TestCase):
     def setUp(self):
-        shutil.rmtree(WORK, ignore_errors=True)
+        # Windows cannot delete the folder while the import page's database is open.
+        database = Path(WORK) / "state.db"
+        if database.exists():
+            app_import.saver(str(database)).conn.close()
+            app_import.saver.clear()
+        shutil.rmtree(WORK)
         Path(WORK).mkdir()
 
 
