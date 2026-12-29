@@ -4,6 +4,15 @@ This prototype reviews purchase requests against policies that change over time.
 
 **The AI reads and explains. A person approves. Plain rules decide.** No model can choose a request's route.
 
+```mermaid
+flowchart LR
+    A["AI drafts rules<br/>and reads requests"] --> B["Code checks"] --> C["Person approves"] --> D["Rule engine decides"] --> E["AI explains"] --> F["Code checks citations"]
+    classDef ai fill:#ede4ff,stroke:#7a4fd0,color:#2b1a55
+    class A,E ai
+```
+
+[docs/TWO_VERSIONS.md](docs/TWO_VERSIONS.md) compares this with the first, rules-only version.
+
 All companies, people, amounts and policies are invented.
 
 ## Run it
@@ -20,7 +29,7 @@ python main.py
 
 This runs offline, prints the results and rewrites `outputs/`. The files should come out identical to the committed ones. Start with `outputs/summary.txt` and `outputs/evaluation.md`.
 
-For the interface, double-click `run.bat` on Windows, or run:
+For the interface, double-click `run.bat` on Windows (left out of emailed copies, because mail services block `.bat` files), or run:
 
 ```bash
 streamlit run app.py
